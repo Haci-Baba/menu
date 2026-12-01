@@ -3,21 +3,12 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta
-      name="description"
-      content="Hacibaba Restaurant - Premium dining experience with grilled meats, pizza, burgers, traditional food, and more. Visit us for an unforgettable culinary journey."
-    />
-    <meta
-      name="keywords"
-      content="restaurant, luxury dining, grilled meats, pizza, burgers, traditional food, seafood, fine dining"
-    />
+    <meta name="description" content="Hacibaba Restaurant - Premium dining experience with grilled meats, pizza, burgers, traditional food, and more. Visit us for an unforgettable culinary journey." />
+    <meta name="keywords" content="restaurant, luxury dining, grilled meats, pizza, burgers, traditional food, seafood, fine dining" />
     <meta name="author" content="Hacibaba Restaurant" />
     <meta name="robots" content="index, follow" />
     <meta property="og:title" content="Hacibaba Restaurant" />
-    <meta
-      property="og:description"
-      content="Experience luxury dining with our exquisite menu featuring grilled meats, seafood, traditional dishes, and more."
-    />
+    <meta property="og:description" content="Experience luxury dining with our exquisite menu featuring grilled meats, seafood, traditional dishes, and more." />
     <meta property="og:type" content="website" />
     <title>Hacibaba Fast Food Restaurant</title>
 
@@ -31,1960 +22,456 @@
     <link rel="dns-prefetch" href="https://fonts.googleapis.com" />
     <link rel="dns-prefetch" href="https://fonts.gstatic.com" />
     <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com" />
-    <link rel="dns-prefetch" href="https://picsum.photos" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      rel="preload"
-      as="image"
-      href="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=1920&q=80"
-      fetchpriority="high"
-    />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700;800&display=swap"
-      rel="stylesheet"
-      media="print"
-      onload="this.media = 'all'"
-    />
-    <noscript
-      ><link
-        href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700;800&display=swap"
-        rel="stylesheet"
-    /></noscript>
-    <link
-      rel="preload"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
-      as="style"
-      onload="
-        this.onload = null;
-        this.rel = 'stylesheet';
-      "
-    />
-    <noscript
-      ><link
-        rel="stylesheet"
-        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
-    /></noscript>
+    <link rel="preload" as="image" href="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=1920&q=80" fetchpriority="high" />
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700;800&display=swap" rel="stylesheet" media="print" onload="this.media = 'all'" />
+    <noscript><link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700;800&display=swap" rel="stylesheet" /></noscript>
+    <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" as="style" onload="this.onload = null; this.rel = 'stylesheet';" />
+    <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" /></noscript>
 
     <style>
-      html.dark-mode-pending body {
-        background-color: #121212 !important;
-      }
-
-      * {
-        -webkit-tap-highlight-color: transparent;
-      }
-
-      button,
-      a,
-      [role="button"] {
-        touch-action: manipulation;
-        -webkit-user-select: none;
-        user-select: none;
-      }
+      html.dark-mode-pending body { background-color: #121212 !important; }
+      * { -webkit-tap-highlight-color: transparent; }
+      button, a, [role="button"] { touch-action: manipulation; -webkit-user-select: none; user-select: none; }
 
       :root {
-        /* Light Mode Colors */
-        --bg-primary: #faf8f5;
-        --bg-secondary: #ffffff;
-        --bg-card: #ffffff;
+        --bg-primary: #faf8f5; --bg-secondary: #ffffff; --bg-card: #ffffff;
         --bg-nav: rgba(255, 255, 255, 0.92);
-        --text-primary: #1a1a1a;
-        --text-secondary: #5a5a5a;
-        --text-muted: #888888;
-        --accent-gold: #cc232a;
-        --accent-gold-dark: #a11e22;
-        --accent-dark: #1a1a2e;
+        --text-primary: #1a1a1a; --text-secondary: #5a5a5a; --text-muted: #888888;
+        --accent-gold: #cc232a; --accent-gold-dark: #a11e22; --accent-dark: #1a1a2e;
         --border-color: #e8e3dc;
         --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.06);
         --shadow-md: 0 6px 24px rgba(0, 0, 0, 0.1);
         --shadow-lg: 0 12px 40px rgba(0, 0, 0, 0.12);
         --shadow-xl: 0 20px 60px rgba(0, 0, 0, 0.15);
         --overlay: rgba(0, 0, 0, 0.55);
-        --gradient-hero: linear-gradient(
-          135deg,
-          rgba(26, 26, 46, 0.85) 0%,
-          rgba(10, 10, 20, 0.7) 100%
-        );
+        --gradient-hero: linear-gradient(135deg, rgba(26, 26, 46, 0.85) 0%, rgba(10, 10, 20, 0.7) 100%);
         --مشويات: #d4a574;
-        --badge-fast: #e8b44b;
-        --badge-drink: #6bb5c9;
-        --badge-pizza: #c94d4d;
-        --badge-burger: #e8943a;
-        --badge-chicken: #f0c060;
-        --badge-dessert: #e08fb5;
-        --badge-salad: #7cb868;
-        --badge-traditional: #b8956c;
-        --badge-seafood: #5b9ecf;
+        --badge-fast: #e8b44b; --badge-drink: #6bb5c9; --badge-pizza: #c94d4d;
+        --badge-burger: #e8943a; --badge-chicken: #f0c060; --badge-dessert: #e08fb5;
+        --badge-salad: #7cb868; --badge-traditional: #b8956c; --badge-seafood: #5b9ecf;
         --star-color: #f0b90b;
         --transition-fast: 0.2s ease;
         --transition-smooth: 0.35s cubic-bezier(0.4, 0, 0.2, 1);
         --transition-bounce: 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
-        --border-radius-sm: 8px;
-        --border-radius-md: 14px;
-        --border-radius-lg: 20px;
-        --border-radius-xl: 28px;
+        --border-radius-sm: 8px; --border-radius-md: 14px; --border-radius-lg: 20px; --border-radius-xl: 28px;
         --font-heading: "Playfair Display", serif;
         --font-body: "Cairo", sans-serif;
       }
-
-      /* Dark Mode Overrides */
       .dark-mode {
-        --bg-primary: #121212;
-        --bg-secondary: #1a1a1a;
-        --bg-card: #1e1e1e;
+        --bg-primary: #121212; --bg-secondary: #1a1a1a; --bg-card: #1e1e1e;
         --bg-nav: rgba(18, 18, 18, 0.94);
-        --text-primary: #e8e6e3;
-        --text-secondary: #b0b0b0;
-        --text-muted: #777777;
+        --text-primary: #e8e6e3; --text-secondary: #b0b0b0; --text-muted: #777777;
         --border-color: #2a2a2a;
         --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.3);
         --shadow-md: 0 6px 24px rgba(0, 0, 0, 0.4);
         --shadow-lg: 0 12px 40px rgba(0, 0, 0, 0.5);
         --shadow-xl: 0 20px 60px rgba(0, 0, 0, 0.6);
         --overlay: rgba(0, 0, 0, 0.7);
-        --gradient-hero: linear-gradient(
-          135deg,
-          rgba(10, 10, 18, 0.9) 0%,
-          rgba(5, 5, 12, 0.8) 100%
-        );
+        --gradient-hero: linear-gradient(135deg, rgba(10, 10, 18, 0.9) 0%, rgba(5, 5, 12, 0.8) 100%);
       }
 
-      /* ============================================
-             GLOBAL RESET & BASE STYLES
-             ============================================ */
-      *,
-      *::before,
-      *::after {
-        box-sizing: border-box;
-        margin: 0;
-        padding: 0;
-      }
-
-      html {
-        scroll-behavior: smooth;
-        scroll-padding-top: 80px;
-        font-size: 16px;
-        overflow-x: hidden;
-        max-width: 100%;
-      }
-
+      *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+      html { scroll-behavior: smooth; scroll-padding-top: 80px; font-size: 16px; overflow-x: hidden; max-width: 100%; }
       body {
-        font-family: var(--font-body);
-        background-color: var(--bg-primary);
-        color: var(--text-primary);
-        line-height: 1.7;
-        transition:
-          background-color 0.25s ease,
-          color 0.25s ease;
-        overflow-x: hidden;
-        max-width: 100%;
-        width: 100%;
-        -webkit-font-smoothing: antialiased;
-        -moz-osx-font-smoothing: grayscale;
+        font-family: var(--font-body); background-color: var(--bg-primary); color: var(--text-primary);
+        line-height: 1.7; transition: background-color 0.25s ease, color 0.25s ease;
+        overflow-x: hidden; max-width: 100%; width: 100%;
+        -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale;
       }
 
-      /* RTL Support */
-      html[dir="rtl"] body {
-        text-align: right;
-        direction: rtl;
-      }
-      html[dir="rtl"] .food-card {
-        direction: rtl;
-        text-align: right;
-      }
-      html[dir="rtl"] .filter-buttons {
-        flex-direction: row-reverse;
-      }
-      html[dir="rtl"] .contact-info i {
-        margin-left: 12px;
-        margin-right: 0;
-      }
+      html[dir="rtl"] body { text-align: right; direction: rtl; }
+      html[dir="rtl"] .food-card { direction: rtl; text-align: right; }
+      html[dir="rtl"] .filter-buttons { flex-direction: row-reverse; }
+      html[dir="rtl"] .contact-info i { margin-left: 12px; margin-right: 0; }
+      html[dir="rtl"] .hero-content { text-align: center; }
+      html[dir="rtl"] .footer-column { text-align: right; }
 
-      html[dir="rtl"] .hero-content {
-        text-align: center;
-      }
-      html[dir="rtl"] .footer-column {
-        text-align: right;
-      }
+      ::-webkit-scrollbar { width: 8px; }
+      ::-webkit-scrollbar-track { background: var(--bg-primary); }
+      ::-webkit-scrollbar-thumb { background: var(--accent-gold); border-radius: 4px; }
+      ::selection { background: var(--accent-gold); color: #fff; }
 
-      /* Scrollbar Styling */
-      ::-webkit-scrollbar {
-        width: 8px;
-      }
-      ::-webkit-scrollbar-track {
-        background: var(--bg-primary);
-      }
-      ::-webkit-scrollbar-thumb {
-        background: var(--accent-gold);
-        border-radius: 4px;
-      }
-
-      /* Selection */
-      ::selection {
-        background: var(--accent-gold);
-        color: #fff;
-      }
-
-      /* ============================================
-             NAVIGATION BAR - STICKY
-             ============================================ */
+      /* NAVBAR */
       .navbar {
-        position: fixed;
-        top: 0;
-        left: 0;
-        right: 0;
-        z-index: 1000;
-        background: var(--bg-nav);
-        backdrop-filter: blur(20px);
-        -webkit-backdrop-filter: blur(20px);
-        border-bottom: 1px solid var(--border-color);
-        padding: 0 24px;
-        height: 72px;
-        display: flex;
-        align-items: center;
-        justify-content: space-between;
-        transition:
-          height 0.2s ease,
-          box-shadow 0.2s ease,
-          border-color 0.2s ease;
-        box-shadow: var(--shadow-sm);
-        will-change: height;
-        contain: layout style;
+        position: fixed; top: 0; left: 0; right: 0; z-index: 1000;
+        background: var(--bg-nav); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px);
+        border-bottom: 1px solid var(--border-color); padding: 0 24px; height: 72px;
+        display: flex; align-items: center; justify-content: space-between;
+        transition: height 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+        box-shadow: var(--shadow-sm); will-change: height; contain: layout style;
       }
-      .navbar.scrolled {
-        box-shadow: 0 4px 30px rgba(0, 0, 0, 0.15);
-        height: 62px;
-        background: var(--bg-nav);
-        border-bottom-color: var(--accent-gold);
-      }
-      .nav-logo {
-        display: flex;
-        align-items: center;
-        gap: 10px;
-        text-decoration: none;
-        color: var(--text-primary);
-        font-family: var(--font-heading);
-        font-size: 1.5rem;
-        font-weight: 700;
-        letter-spacing: 0.5px;
-      }
-      .nav-logo .logo-icon {
-        width: 42px;
-        height: 42px;
-        background: var(--accent-gold);
-        border-radius: 50%;
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        color: #fff;
-        font-size: 1.2rem;
-        flex-shrink: 0;
-        transition: transform var(--transition-bounce);
-        will-change: transform;
-      }
-      .nav-logo:hover .logo-icon {
-        transform: rotate(-15deg) scale(1.1);
-      }
-      .nav-links {
-        display: flex;
-        align-items: center;
-        gap: 8px;
-        list-style: none;
-        flex-wrap: wrap;
-      }
-      .nav-links a {
-        text-decoration: none;
-        color: var(--text-secondary);
-        font-weight: 500;
-        font-size: 0.95rem;
-        padding: 8px 16px;
-        border-radius: 25px;
-        transition: all var(--transition-fast);
-        white-space: nowrap;
-      }
-      .nav-links a:hover,
-      .nav-links a.active {
-        color: var(--accent-gold);
-        background: rgba(200, 169, 126, 0.08);
-      }
-      .nav-actions {
-        display: flex;
-        align-items: center;
-        gap: 8px;
-        flex-shrink: 0;
-      }
-      .lang-btn {
-        background: transparent;
-        border: 1.5px solid var(--border-color);
-        color: var(--text-secondary);
-        padding: 7px 12px;
-        border-radius: 20px;
-        cursor: pointer;
-        font-size: 0.8rem;
-        font-weight: 600;
-        letter-spacing: 0.5px;
-        transition:
-          background-color 0.15s ease,
-          color 0.15s ease,
-          border-color 0.15s ease;
-        font-family: var(--font-body);
-        white-space: nowrap;
-        touch-action: manipulation;
-      }
-      .lang-btn:hover,
-      .lang-btn.active {
-        background: var(--accent-gold);
-        color: #fff;
-        border-color: var(--accent-gold);
-      }
-      .dark-toggle {
-        background: transparent;
-        border: 1.5px solid var(--border-color);
-        color: var(--text-secondary);
-        width: 38px;
-        height: 38px;
-        border-radius: 50%;
-        cursor: pointer;
-        font-size: 1.1rem;
-        transition:
-          background-color 0.15s ease,
-          color 0.15s ease,
-          border-color 0.15s ease,
-          transform 0.2s ease;
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        flex-shrink: 0;
-        touch-action: manipulation;
-      }
-      .dark-toggle:hover {
-        background: var(--accent-gold);
-        color: #fff;
-        border-color: var(--accent-gold);
-        transform: rotate(20deg);
-      }
-      .hamburger {
-        display: none;
-        background: transparent;
-        border: none;
-        color: var(--text-primary);
-        font-size: 1.5rem;
-        cursor: pointer;
-        padding: 8px;
-        z-index: 1001;
-      }
+      .navbar.scrolled { box-shadow: 0 4px 30px rgba(0, 0, 0, 0.15); height: 62px; background: var(--bg-nav); border-bottom-color: var(--accent-gold); }
+      .nav-logo { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--text-primary); font-family: var(--font-heading); font-size: 1.5rem; font-weight: 700; letter-spacing: 0.5px; }
+      .nav-logo .logo-icon { width: 42px; height: 42px; background: var(--accent-gold); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: #fff; font-size: 1.2rem; flex-shrink: 0; transition: transform var(--transition-bounce); will-change: transform; }
+      .nav-logo:hover .logo-icon { transform: rotate(-15deg) scale(1.1); }
+      .nav-links { display: flex; align-items: center; gap: 8px; list-style: none; flex-wrap: wrap; }
+      .nav-links a { text-decoration: none; color: var(--text-secondary); font-weight: 500; font-size: 0.95rem; padding: 8px 16px; border-radius: 25px; transition: all var(--transition-fast); white-space: nowrap; }
+      .nav-links a:hover, .nav-links a.active { color: var(--accent-gold); background: rgba(200, 169, 126, 0.08); }
+      .nav-actions { display: flex; align-items: center; gap: 8px; flex-shrink: 0; }
+      .lang-btn { background: transparent; border: 1.5px solid var(--border-color); color: var(--text-secondary); padding: 7px 12px; border-radius: 20px; cursor: pointer; font-size: 0.8rem; font-weight: 600; letter-spacing: 0.5px; transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease; font-family: var(--font-body); white-space: nowrap; touch-action: manipulation; }
+      .lang-btn:hover, .lang-btn.active { background: var(--accent-gold); color: #fff; border-color: var(--accent-gold); }
+      .dark-toggle { background: transparent; border: 1.5px solid var(--border-color); color: var(--text-secondary); width: 38px; height: 38px; border-radius: 50%; cursor: pointer; font-size: 1.1rem; transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease, transform 0.2s ease; display: flex; align-items: center; justify-content: center; flex-shrink: 0; touch-action: manipulation; }
+      .dark-toggle:hover { background: var(--accent-gold); color: #fff; border-color: var(--accent-gold); transform: rotate(20deg); }
+      .hamburger { display: none; background: transparent; border: none; color: var(--text-primary); font-size: 1.5rem; cursor: pointer; padding: 8px; z-index: 1001; }
 
-      /* ============================================
-             HERO SECTION
-             ============================================ */
-      .hero {
-        position: relative;
-        min-height: 100vh;
-        width: 100%;
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        background: url("img/hero.jpeg") center/cover no-repeat;
-        background-attachment: fixed; /* overridden to scroll on mobile below */
-        margin-top: 0;
-        padding: 100px 24px 60px;
-      }
-      .hero::before {
-        content: "";
-        position: absolute;
-        inset: 0;
-        background: var(--gradient-hero);
-        z-index: 1;
-      }
-      .hero-content {
-        position: relative;
-        z-index: 2;
-        text-align: center;
-        max-width: 750px;
-        color: #ffffff;
-        animation: fadeInUp 1s ease forwards;
-      }
-      .hero-logo-circle {
-        width: 100px;
-        height: 100px;
-        background: var(--accent-gold);
-        border-radius: 50%;
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        margin: 0 auto 24px;
-        font-size: 2.8rem;
-        color: #fff;
-        box-shadow: 0 8px 40px rgba(200, 169, 126, 0.5);
-        animation: pulse 2.5s ease-in-out infinite;
-      }
-      @keyframes pulse {
-        0%,
-        100% {
-          box-shadow: 0 8px 40px rgba(200, 169, 126, 0.5);
-        }
-        50% {
-          box-shadow: 0 8px 70px rgba(200, 169, 126, 0.8);
-        }
-      }
-      .hero-content h1 {
-        font-family: var(--font-heading);
-        font-size: 3.5rem;
-        font-weight: 800;
-        letter-spacing: 1px;
-        margin-bottom: 16px;
-        line-height: 1.2;
-      }
-      .hero-content .tagline {
-        font-size: 1.2rem;
-        font-weight: 400;
-        opacity: 0.9;
-        margin-bottom: 12px;
-        letter-spacing: 2px;
-        text-transform: uppercase;
-      }
-      .hero-content p {
-        font-size: 1.1rem;
-        opacity: 0.85;
-        margin-bottom: 32px;
-        max-width: 550px;
-        margin-left: auto;
-        margin-right: auto;
-      }
-      .hero-buttons {
-        display: flex;
-        gap: 16px;
-        flex-wrap: wrap;
-        justify-content: center;
-      }
-      .btn {
-        display: inline-block;
-        padding: 14px 32px;
-        border-radius: 30px;
-        font-weight: 600;
-        font-size: 1rem;
-        text-decoration: none;
-        cursor: pointer;
-        border: 2px solid transparent;
-        transition: all var(--transition-bounce);
-        font-family: var(--font-body);
-        letter-spacing: 0.5px;
-        white-space: nowrap;
-      }
-      .btn-primary {
-        background: var(--accent-gold);
-        color: #fff;
-        border-color: var(--accent-gold);
-      }
-      .btn-primary:hover {
-        background: var(--accent-gold-dark);
-        border-color: var(--accent-gold-dark);
-        transform: translateY(-3px);
-        box-shadow: 0 10px 30px rgba(200, 169, 126, 0.4);
-      }
-      .btn-outline {
-        background: transparent;
-        color: #fff;
-        border-color: rgba(255, 255, 255, 0.5);
-      }
-      .btn-outline:hover {
-        background: rgba(255, 255, 255, 0.12);
-        border-color: #fff;
-        transform: translateY(-3px);
-      }
+      /* HERO */
+      .hero { position: relative; min-height: 100vh; width: 100%; display: flex; align-items: center; justify-content: center; background: url("img/hero.jpeg") center/cover no-repeat; background-attachment: fixed; margin-top: 0; padding: 100px 24px 60px; }
+      .hero::before { content: ""; position: absolute; inset: 0; background: var(--gradient-hero); z-index: 1; }
+      .hero-content { position: relative; z-index: 2; text-align: center; max-width: 750px; color: #ffffff; animation: fadeInUp 1s ease forwards; }
+      .hero-logo-circle { width: 100px; height: 100px; background: var(--accent-gold); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 24px; font-size: 2.8rem; color: #fff; box-shadow: 0 8px 40px rgba(200, 169, 126, 0.5); animation: pulse 2.5s ease-in-out infinite; }
+      @keyframes pulse { 0%, 100% { box-shadow: 0 8px 40px rgba(200, 169, 126, 0.5); } 50% { box-shadow: 0 8px 70px rgba(200, 169, 126, 0.8); } }
+      .hero-content h1 { font-family: var(--font-heading); font-size: 3.5rem; font-weight: 800; letter-spacing: 1px; margin-bottom: 16px; line-height: 1.2; }
+      .hero-content .tagline { font-size: 1.2rem; font-weight: 400; opacity: 0.9; margin-bottom: 12px; letter-spacing: 2px; text-transform: uppercase; }
+      .hero-content p { font-size: 1.1rem; opacity: 0.85; margin-bottom: 32px; max-width: 550px; margin-left: auto; margin-right: auto; }
+      .hero-buttons { display: flex; gap: 16px; flex-wrap: wrap; justify-content: center; }
+      .btn { display: inline-block; padding: 14px 32px; border-radius: 30px; font-weight: 600; font-size: 1rem; text-decoration: none; cursor: pointer; border: 2px solid transparent; transition: all var(--transition-bounce); font-family: var(--font-body); letter-spacing: 0.5px; white-space: nowrap; }
+      .btn-primary { background: var(--accent-gold); color: #fff; border-color: var(--accent-gold); }
+      .btn-primary:hover { background: var(--accent-gold-dark); border-color: var(--accent-gold-dark); transform: translateY(-3px); box-shadow: 0 10px 30px rgba(200, 169, 126, 0.4); }
+      .btn-outline { background: transparent; color: #fff; border-color: rgba(255, 255, 255, 0.5); }
+      .btn-outline:hover { background: rgba(255, 255, 255, 0.12); border-color: #fff; transform: translateY(-3px); }
 
-      /* ============================================
-             SECTIONS GENERAL
-             ============================================ */
-      .section {
-        padding: 80px 24px;
-        max-width: 1300px;
-        margin: 0 auto;
-      }
-      .section-header {
-        text-align: center;
-        margin-bottom: 48px;
-      }
-      .section-title {
-        font-family: var(--font-heading);
-        font-size: 2.6rem;
-        font-weight: 700;
-        color: var(--text-primary);
-        margin-bottom: 8px;
-        position: relative;
-        display: inline-block;
-      }
-      .section-title::after {
-        content: "";
-        position: absolute;
-        bottom: -8px;
-        left: 50%;
-        transform: translateX(-50%);
-        width: 60px;
-        height: 3px;
-        background: var(--accent-gold);
-        border-radius: 2px;
-      }
-      .section-subtitle {
-        color: var(--text-muted);
-        font-size: 1rem;
-        margin-top: 16px;
-        letter-spacing: 1px;
-      }
+      /* SECTIONS */
+      .section { padding: 80px 24px; max-width: 1300px; margin: 0 auto; }
+      .section-header { text-align: center; margin-bottom: 48px; }
+      .section-title { font-family: var(--font-heading); font-size: 2.6rem; font-weight: 700; color: var(--text-primary); margin-bottom: 8px; position: relative; display: inline-block; }
+      .section-title::after { content: ""; position: absolute; bottom: -8px; left: 50%; transform: translateX(-50%); width: 60px; height: 3px; background: var(--accent-gold); border-radius: 2px; }
+      .section-subtitle { color: var(--text-muted); font-size: 1rem; margin-top: 16px; letter-spacing: 1px; }
 
-      /* ============================================
-             SEARCH BAR
-             ============================================ */
-      .search-wrapper {
-        display: flex;
-        justify-content: center;
-        margin-bottom: 28px;
-      }
-      .search-input {
-        width: 100%;
-        max-width: 500px;
-        padding: 14px 20px 14px 48px;
-        border: 2px solid var(--border-color);
-        border-radius: 30px;
-        font-size: 1rem;
-        font-family: var(--font-body);
-        background: var(--bg-card);
-        color: var(--text-primary);
-        transition: all var(--transition-fast);
-        outline: none;
-      }
-      .search-input:focus {
-        border-color: var(--accent-gold);
-        box-shadow: 0 0 0 4px rgba(200, 169, 126, 0.1);
-      }
-      .search-icon-wrapper {
-        position: relative;
-        max-width: 500px;
-        width: 100%;
-      }
-      .search-icon-wrapper .fa-search {
-        position: absolute;
-        left: 18px;
-        top: 50%;
-        transform: translateY(-50%);
-        color: var(--text-muted);
-        font-size: 1rem;
-        pointer-events: none;
-      }
-      html[dir="rtl"] .search-icon-wrapper .fa-search {
-        left: auto;
-        right: 18px;
-      }
-      html[dir="rtl"] .search-input {
-        padding: 14px 48px 14px 20px;
-      }
+      /* SEARCH */
+      .search-wrapper { display: flex; justify-content: center; margin-bottom: 28px; }
+      .search-input { width: 100%; max-width: 500px; padding: 14px 20px 14px 48px; border: 2px solid var(--border-color); border-radius: 30px; font-size: 1rem; font-family: var(--font-body); background: var(--bg-card); color: var(--text-primary); transition: all var(--transition-fast); outline: none; }
+      .search-input:focus { border-color: var(--accent-gold); box-shadow: 0 0 0 4px rgba(200, 169, 126, 0.1); }
+      .search-icon-wrapper { position: relative; max-width: 500px; width: 100%; }
+      .search-icon-wrapper .fa-search { position: absolute; left: 18px; top: 50%; transform: translateY(-50%); color: var(--text-muted); font-size: 1rem; pointer-events: none; }
+      html[dir="rtl"] .search-icon-wrapper .fa-search { left: auto; right: 18px; }
+      html[dir="rtl"] .search-input { padding: 14px 48px 14px 20px; }
 
-      /* ============================================
-             FILTER BUTTONS
-             ============================================ */
-      .filter-buttons {
-        display: flex;
-        flex-wrap: wrap;
-        gap: 10px;
-        justify-content: center;
-        margin-bottom: 36px;
-      }
-      .filter-btn {
-        padding: 10px 20px;
-        border-radius: 25px;
-        border: 1.5px solid var(--border-color);
-        background: var(--bg-card);
-        color: var(--text-secondary);
-        cursor: pointer;
-        font-weight: 500;
-        font-size: 0.9rem;
-        transition:
-          background-color 0.15s ease,
-          color 0.15s ease,
-          border-color 0.15s ease,
-          box-shadow 0.15s ease;
-        font-family: var(--font-body);
-        white-space: nowrap;
-        touch-action: manipulation;
-      }
-      .filter-btn:hover,
-      .filter-btn.active {
-        background: var(--accent-gold);
-        color: #fff;
-        border-color: var(--accent-gold);
-        box-shadow: 0 4px 16px rgba(200, 169, 126, 0.3);
-      }
+      /* FILTERS */
+      .filter-buttons { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin-bottom: 36px; }
+      .filter-btn { padding: 10px 20px; border-radius: 25px; border: 1.5px solid var(--border-color); background: var(--bg-card); color: var(--text-secondary); cursor: pointer; font-weight: 500; font-size: 0.9rem; transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease; font-family: var(--font-body); white-space: nowrap; touch-action: manipulation; }
+      .filter-btn:hover, .filter-btn.active { background: var(--accent-gold); color: #fff; border-color: var(--accent-gold); box-shadow: 0 4px 16px rgba(200, 169, 126, 0.3); }
 
-      /* ============================================
-             FOOD CARDS GRID
-             ============================================ */
-      .food-grid {
-        display: grid;
-        grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
-        gap: 24px;
-      }
-      .food-card {
-        background: var(--bg-card);
-        border-radius: var(--border-radius-lg);
-        overflow: hidden;
-        box-shadow: var(--shadow-sm);
-        transition:
-          transform 0.25s cubic-bezier(0.4, 0, 0.2, 1),
-          box-shadow 0.25s ease,
-          border-color 0.2s ease,
-          opacity 0.4s ease;
-        border: 1px solid var(--border-color);
-        display: flex;
-        flex-direction: column;
-        opacity: 0;
-        transform: translateY(30px);
-        will-change: transform, opacity;
-        contain: layout;
-      }
-      .food-card.visible {
-        opacity: 1;
-        transform: translateY(0);
-      }
-      .food-card:hover {
-        transform: translateY(-6px);
-        box-shadow: var(--shadow-lg);
-        border-color: var(--accent-gold);
-      }
-      .food-card-img {
-        position: relative;
-        width: 100%;
-        height: 220px;
-        overflow: hidden;
-        background: #e0dcd5;
-      }
-      .food-card-img img {
-        width: 100%;
-        height: 100%;
-        object-fit: cover;
-        transition: transform 0.4s ease;
-        will-change: transform;
-      }
-      .food-card:hover .food-card-img img {
-        transform: scale(1.08);
-      }
-      .category-badge {
-        position: absolute;
-        top: 6px;
-        right: 6px;
-        padding: 4px 8px;
-        border-radius: 14px;
-        font-size: 0.62rem;
-        font-weight: 600;
-        color: #fff;
-        letter-spacing: 0.3px;
-        text-transform: uppercase;
-        z-index: 2;
-        backdrop-filter: blur(3px);
-        line-height: 1;
-      }
+      /* FOOD CARDS */
+      .food-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 24px; }
+      .food-card { background: var(--bg-card); border-radius: var(--border-radius-lg); overflow: hidden; box-shadow: var(--shadow-sm); transition: transform 0.25s cubic-bezier(0.4, 0, 0.2, 1), box-shadow 0.25s ease, border-color 0.2s ease, opacity 0.4s ease; border: 1px solid var(--border-color); display: flex; flex-direction: column; opacity: 0; transform: translateY(30px); will-change: transform, opacity; contain: layout; }
+      .food-card.visible { opacity: 1; transform: translateY(0); }
+      .food-card:hover { transform: translateY(-6px); box-shadow: var(--shadow-lg); border-color: var(--accent-gold); }
+      .food-card-img { position: relative; width: 100%; height: 220px; overflow: hidden; background: #e0dcd5; }
+      .food-card-img img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.4s ease; will-change: transform; }
+      .food-card:hover .food-card-img img { transform: scale(1.08); }
+      .img-fallback { width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; font-size: 2.5rem; color: var(--accent-gold); }
+      .category-badge { position: absolute; top: 6px; right: 6px; padding: 4px 8px; border-radius: 14px; font-size: 0.62rem; font-weight: 600; color: #fff; letter-spacing: 0.3px; text-transform: uppercase; z-index: 2; backdrop-filter: blur(3px); line-height: 1; }
+      html[dir="rtl"] .category-badge { right: auto; left: 6px; }
+      .مشويات { background: var(--مشويات); }
+      .badge-fast { background: var(--badge-fast); }
+      .badge-drink { background: var(--badge-drink); }
+      .badge-pizza { background: var(--badge-pizza); }
+      .badge-burger { background: var(--badge-burger); }
+      .badge-chicken { background: var(--badge-chicken); }
+      .badge-dessert { background: var(--badge-dessert); }
+      .badge-salad { background: var(--badge-salad); }
+      .badge-traditional { background: var(--badge-traditional); }
+      .badge-seafood { background: var(--badge-seafood); }
+      .food-card-body { padding: 20px; flex: 1; display: flex; flex-direction: column; gap: 8px; }
+      .food-card-body h3 { font-family: var(--font-heading); font-size: 1.3rem; font-weight: 700; color: var(--text-primary); margin: 0; }
+      .food-card-body .food-desc { color: var(--text-muted); font-size: 0.9rem; line-height: 1.5; flex: 1; }
+      .food-card-footer { display: flex; align-items: center; justify-content: space-between; margin-top: 4px; }
+      .food-price { font-size: 1.4rem; font-weight: 700; color: #e84d52; font-family: var(--font-heading); }
+      .food-rating { display: flex; align-items: center; gap: 4px; color: var(--star-color); font-size: 0.9rem; font-weight: 600; }
+      .food-rating span { color: var(--text-muted); font-weight: 400; font-size: 0.8rem; }
+      .no-results { text-align: center; padding: 60px 20px; color: var(--text-muted); grid-column: 1 / -1; font-size: 1.2rem; }
+      .no-results i { font-size: 3rem; display: block; margin-bottom: 16px; color: var(--accent-gold); }
 
-      html[dir="rtl"] .category-badge {
-        right: auto;
-        left: 6px;
-      }
-      .مشويات {
-        background: var(--مشويات);
-      }
-      .badge-fast {
-        background: var(--badge-fast);
-      }
-      .badge-drink {
-        background: var(--badge-drink);
-      }
-      .badge-pizza {
-        background: var(--badge-pizza);
-      }
-      .badge-burger {
-        background: var(--badge-burger);
-      }
-      .badge-chicken {
-        background: var(--badge-chicken);
-      }
-      .badge-dessert {
-        background: var(--badge-dessert);
-      }
-      .badge-salad {
-        background: var(--badge-salad);
-      }
-      .badge-traditional {
-        background: var(--badge-traditional);
-      }
-      .badge-seafood {
-        background: var(--badge-seafood);
-      }
-      .food-card-body {
-        padding: 20px;
-        flex: 1;
-        display: flex;
-        flex-direction: column;
-        gap: 8px;
-      }
-      .food-card-body h3 {
-        font-family: var(--font-heading);
-        font-size: 1.3rem;
-        font-weight: 700;
-        color: var(--text-primary);
-        margin: 0;
-      }
-      .food-card-body .food-desc {
-        color: var(--text-muted);
-        font-size: 0.9rem;
-        line-height: 1.5;
-        flex: 1;
-      }
-      .food-card-footer {
-        display: flex;
-        align-items: center;
-        justify-content: space-between;
-        margin-top: 4px;
-      }
-      .food-price {
-        font-size: 1.4rem;
-        font-weight: 700;
-        color: #e84d52;
-        font-family: var(--font-heading);
-      }
-      .food-rating {
-        display: flex;
-        align-items: center;
-        gap: 4px;
-        color: var(--star-color);
-        font-size: 0.9rem;
-        font-weight: 600;
-      }
-      .food-rating span {
-        color: var(--text-muted);
-        font-weight: 400;
-        font-size: 0.8rem;
-      }
-      .no-results {
-        text-align: center;
-        padding: 60px 20px;
-        color: var(--text-muted);
-        grid-column: 1 / -1;
-        font-size: 1.2rem;
-      }
-      .no-results i {
-        font-size: 3rem;
-        display: block;
-        margin-bottom: 16px;
-        color: var(--accent-gold);
-      }
+      /* LOCATION */
+      .location-section { background: var(--bg-secondary); padding: 80px 24px; border-top: 1px solid var(--border-color); border-bottom: 1px solid var(--border-color); }
+      .location-inner { max-width: 1300px; margin: 0 auto; }
+      .map-container { border-radius: var(--border-radius-lg); overflow: hidden; box-shadow: var(--shadow-lg); border: 1px solid var(--border-color); aspect-ratio: 16/9; min-height: 350px; }
+      .map-container iframe { width: 100%; height: 100%; border: none; }
 
-      /* ============================================
-             LOCATION / MAP SECTION
-             ============================================ */
-      .location-section {
-        background: var(--bg-secondary);
-        padding: 80px 24px;
-        border-top: 1px solid var(--border-color);
-        border-bottom: 1px solid var(--border-color);
-      }
-      .location-inner {
-        max-width: 1300px;
-        margin: 0 auto;
-      }
-      .map-container {
-        border-radius: var(--border-radius-lg);
-        overflow: hidden;
-        box-shadow: var(--shadow-lg);
-        border: 1px solid var(--border-color);
-        aspect-ratio: 16/9;
-        min-height: 350px;
-      }
-      .map-container iframe {
-        width: 100%;
-        height: 100%;
-        border: none;
-      }
+      /* CONTACT */
+      .contact-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 28px; }
+      .contact-card { background: var(--bg-card); border-radius: var(--border-radius-lg); padding: 28px; text-align: center; border: 1px solid var(--border-color); box-shadow: var(--shadow-sm); transition: all var(--transition-smooth); }
 
-      /* ============================================
-             CONTACT SECTION
-             ============================================ */
-      .contact-grid {
-        display: grid;
-        grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-        gap: 28px;
-      }
-      .contact-card {
-        background: var(--bg-card);
-        border-radius: var(--border-radius-lg);
-        padding: 28px;
-        text-align: center;
-        border: 1px solid var(--border-color);
-        box-shadow: var(--shadow-sm);
-        transition: all var(--transition-smooth);
-      }
-      /* ============================================
-             NAVBAR — ALWAYS LTR (logo-left, links-center, actions-right)
-             Works identically in English, Arabic, and Kurdish.
-             ============================================ */
-      .navbar {
-        direction: ltr;
-      }
-      html[dir="rtl"] .navbar {
-        direction: ltr !important;
-      }
-      html[dir="rtl"] .nav-links {
-        direction: ltr !important;
-      }
-      html[dir="rtl"] .nav-actions {
-        direction: ltr !important;
-      }
-      .nav-links a {
-        text-align: center;
-      }
-      .contact-card:hover {
-        box-shadow: var(--shadow-md);
-        transform: translateY(-4px);
-        border-color: var(--accent-gold);
-      }
-      .contact-card i {
-        font-size: 2.2rem;
-        color: var(--accent-gold);
-        margin-bottom: 12px;
-      }
-      .contact-card h4 {
-        font-family: var(--font-heading);
-        font-size: 1.2rem;
-        margin-bottom: 8px;
-        color: var(--text-primary);
-      }
-      .contact-card p,
-      .contact-card a {
-        color: var(--text-secondary);
-        text-decoration: none;
-        font-size: 0.95rem;
-        transition: color var(--transition-fast);
-      }
-      .contact-card a:hover {
-        color: var(--accent-gold);
-      }
-      .social-icons {
-        display: flex;
-        gap: 12px;
-        justify-content: center;
-        margin-top: 12px;
-      }
-      .social-icons a {
-        width: 42px;
-        height: 42px;
-        border-radius: 50%;
-        background: var(--border-color);
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        color: var(--text-secondary);
-        font-size: 1.1rem;
-        transition: all var(--transition-bounce);
-        text-decoration: none;
-      }
-      .social-icons a:hover {
-        background: var(--accent-gold);
-        color: #fff;
-        transform: translateY(-3px);
-      }
-      .whatsapp-float {
-        position: fixed;
-        bottom: 28px;
-        right: 28px;
-        z-index: 999;
-        width: 58px;
-        height: 58px;
-        background: #25d366;
-        color: #fff;
-        border-radius: 50%;
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        font-size: 1.6rem;
-        box-shadow: 0 6px 24px rgba(37, 211, 102, 0.4);
-        cursor: pointer;
-        transition: all var(--transition-bounce);
-        text-decoration: none;
-      }
-      .whatsapp-float:hover {
-        transform: scale(1.12);
-        box-shadow: 0 10px 32px rgba(37, 211, 102, 0.55);
-      }
-      html[dir="rtl"] .whatsapp-float {
-        right: 28px;
-        left: auto;
-      }
+      /* NAVBAR ALWAYS LTR */
+      .navbar { direction: ltr; }
+      html[dir="rtl"] .navbar { direction: ltr !important; }
+      html[dir="rtl"] .nav-links { direction: ltr !important; }
+      html[dir="rtl"] .nav-actions { direction: ltr !important; }
+      .nav-links a { text-align: center; }
+      .contact-card:hover { box-shadow: var(--shadow-md); transform: translateY(-4px); border-color: var(--accent-gold); }
+      .contact-card i { font-size: 2.2rem; color: var(--accent-gold); margin-bottom: 12px; }
+      .contact-card h4 { font-family: var(--font-heading); font-size: 1.2rem; margin-bottom: 8px; color: var(--text-primary); }
+      .contact-card p, .contact-card a { color: var(--text-secondary); text-decoration: none; font-size: 0.95rem; transition: color var(--transition-fast); }
+      .contact-card a:hover { color: var(--accent-gold); }
+      .social-icons { display: flex; gap: 12px; justify-content: center; margin-top: 12px; }
+      .social-icons a { width: 42px; height: 42px; border-radius: 50%; background: var(--border-color); display: flex; align-items: center; justify-content: center; color: var(--text-secondary); font-size: 1.1rem; transition: all var(--transition-bounce); text-decoration: none; }
+      .social-icons a:hover { background: var(--accent-gold); color: #fff; transform: translateY(-3px); }
+      .whatsapp-float { position: fixed; bottom: 28px; right: 28px; z-index: 999; width: 58px; height: 58px; background: #25d366; color: #fff; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 1.6rem; box-shadow: 0 6px 24px rgba(37, 211, 102, 0.4); cursor: pointer; transition: all var(--transition-bounce); text-decoration: none; }
+      .whatsapp-float:hover { transform: scale(1.12); box-shadow: 0 10px 32px rgba(37, 211, 102, 0.55); }
+      html[dir="rtl"] .whatsapp-float { right: 28px; left: auto; }
 
-      /* BETTER MOBILE SIZE FIX */
       @media (max-width: 768px) {
-        .location-info {
-          display: flex;
-          flex-direction: column;
-          gap: 12px;
-          padding: 0 10px;
-        }
-
-        .location-card {
-          width: 100%;
-          padding: 14px 12px !important;
-          border-radius: 14px;
-          min-height: auto;
-        }
-
-        .location-card i {
-          font-size: 20px !important;
-          margin-bottom: 8px;
-        }
-
-        .location-card h4 {
-          font-size: 17px !important;
-          margin: 6px 0;
-          line-height: 1.3;
-        }
-
-        .location-card p,
-        .location-card a {
-          font-size: 12px !important;
-          line-height: 1.5;
-          margin: 2px 0;
-          word-break: break-word;
-        }
-
-        /* MAP */
-        .map-container,
-        .map-container iframe {
-          width: 100%;
-          height: 350px !important;
-          border-radius: 14px;
-        }
+        .location-info { display: flex; flex-direction: column; gap: 12px; padding: 0 10px; }
+        .location-card { width: 100%; padding: 14px 12px !important; border-radius: 14px; min-height: auto; }
+        .location-card i { font-size: 20px !important; margin-bottom: 8px; }
+        .location-card h4 { font-size: 17px !important; margin: 6px 0; line-height: 1.3; }
+        .location-card p, .location-card a { font-size: 12px !important; line-height: 1.5; margin: 2px 0; word-break: break-word; }
+        .map-container, .map-container iframe { width: 100%; height: 350px !important; border-radius: 14px; }
       }
 
-      /* ============================================
-             FOOTER - REFACTORED
-             ============================================ */
-      .footer {
-        background: #0f0f1a;
-        color: #ccc;
-        padding: 60px 24px 0;
-      }
-      .footer-grid {
-        display: grid;
-        grid-template-columns: 2fr 1fr;
-        gap: 40px;
-        max-width: 1200px;
-        margin: 0 auto 48px;
-        text-align: left;
-        align-items: start;
-      }
-      html[dir="rtl"] .footer-grid {
-        text-align: right;
-      }
-      .footer-logo {
-        display: flex;
-        align-items: center;
-        gap: 10px;
-        margin-bottom: 16px;
-        font-family: var(--font-heading);
-        font-size: 1.4rem;
-        color: #fff;
-        font-weight: 700;
-      }
-      .footer-logo-icon {
-        width: 38px;
-        height: 38px;
-        background: var(--accent-gold);
-        border-radius: 50%;
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        color: #fff;
-        font-size: 1rem;
-        flex-shrink: 0;
-      }
-      .footer-desc {
-        color: #999;
-        font-size: 0.88rem;
-        line-height: 1.75;
-        margin-bottom: 22px;
-        max-width: 320px;
-        width: 100%;
-      }
-      .footer-social {
-        display: flex;
-        gap: 10px;
-        flex-wrap: wrap;
-      }
-      .footer-social a {
-        width: 38px;
-        height: 38px;
-        border-radius: 50%;
-        background: rgba(255, 255, 255, 0.06);
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        color: #ccc;
-        font-size: 1rem;
-        transition: all var(--transition-bounce);
-        text-decoration: none;
-        border: 1px solid rgba(255, 255, 255, 0.1);
-      }
-      .footer-social a:hover {
-        background: var(--accent-gold);
-        color: #fff;
-        border-color: var(--accent-gold);
-        transform: translateY(-4px);
-      }
-      .footer-column h4 {
-        font-family: var(--font-heading);
-        color: #fff;
-        font-size: 1.05rem;
-        margin-bottom: 20px;
-        position: relative;
-        padding-bottom: 12px;
-      }
-      .footer-column h4::after {
-        content: "";
-        position: absolute;
-        bottom: 0;
-        left: 0;
-        width: 28px;
-        height: 2px;
-        background: var(--accent-gold);
-        border-radius: 1px;
-      }
-      html[dir="rtl"] .footer-column h4::after {
-        left: auto;
-        right: 0;
-      }
-      .footer-column ul {
-        list-style: none;
-      }
-      .footer-column ul li {
-        margin-bottom: 10px;
-      }
-      .footer-column ul li a,
-      .footer-column ul li span {
-        color: #999;
-        text-decoration: none;
-        transition: color var(--transition-fast);
-        font-size: 0.88rem;
-        display: flex;
-        align-items: flex-start;
-        gap: 9px;
-        line-height: 1.5;
-      }
-      .footer-column ul li a:hover {
-        color: var(--accent-gold);
-      }
-      .footer-column ul li i {
-        color: var(--accent-gold);
-        width: 14px;
-        margin-top: 3px;
-        flex-shrink: 0;
-        font-size: 0.85rem;
-      }
-      .footer-divider {
-        border: none;
-        border-top: 1px solid rgba(255, 255, 255, 0.06);
-        max-width: 1200px;
-        margin: 0 auto;
-      }
-      .footer-bottom {
-        padding: 20px 0 24px;
-        display: flex;
-        align-items: center;
-        justify-content: space-between;
-        flex-wrap: wrap;
-        gap: 8px;
-        font-size: 0.82rem;
-        color: #555;
-        max-width: 1200px;
-        margin: 0 auto;
-      }
+      /* FOOTER */
+      .footer { background: #0f0f1a; color: #ccc; padding: 60px 24px 0; }
+      .footer-grid { display: grid; grid-template-columns: 2fr 1fr; gap: 40px; max-width: 1200px; margin: 0 auto 48px; text-align: left; align-items: start; }
+      html[dir="rtl"] .footer-grid { text-align: right; }
+      .footer-logo { display: flex; align-items: center; gap: 10px; margin-bottom: 16px; font-family: var(--font-heading); font-size: 1.4rem; color: #fff; font-weight: 700; }
+      .footer-logo-icon { width: 38px; height: 38px; background: var(--accent-gold); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: #fff; font-size: 1rem; flex-shrink: 0; }
+      .footer-desc { color: #999; font-size: 0.88rem; line-height: 1.75; margin-bottom: 22px; max-width: 320px; width: 100%; }
+      .footer-social { display: flex; gap: 10px; flex-wrap: wrap; }
+      .footer-social a { width: 38px; height: 38px; border-radius: 50%; background: rgba(255, 255, 255, 0.06); display: flex; align-items: center; justify-content: center; color: #ccc; font-size: 1rem; transition: all var(--transition-bounce); text-decoration: none; border: 1px solid rgba(255, 255, 255, 0.1); }
+      .footer-social a:hover { background: var(--accent-gold); color: #fff; border-color: var(--accent-gold); transform: translateY(-4px); }
+      .footer-column h4 { font-family: var(--font-heading); color: #fff; font-size: 1.05rem; margin-bottom: 20px; position: relative; padding-bottom: 12px; }
+      .footer-column h4::after { content: ""; position: absolute; bottom: 0; left: 0; width: 28px; height: 2px; background: var(--accent-gold); border-radius: 1px; }
+      html[dir="rtl"] .footer-column h4::after { left: auto; right: 0; }
+      .footer-column ul { list-style: none; }
+      .footer-column ul li { margin-bottom: 10px; }
+      .footer-column ul li a, .footer-column ul li span { color: #999; text-decoration: none; transition: color var(--transition-fast); font-size: 0.88rem; display: flex; align-items: flex-start; gap: 9px; line-height: 1.5; }
+      .footer-column ul li a:hover { color: var(--accent-gold); }
+      .footer-column ul li i { color: var(--accent-gold); width: 14px; margin-top: 3px; flex-shrink: 0; font-size: 0.85rem; }
+      .footer-divider { border: none; border-top: 1px solid rgba(255, 255, 255, 0.06); max-width: 1200px; margin: 0 auto; }
+      .footer-bottom { padding: 20px 0 24px; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px; font-size: 0.82rem; color: #555; max-width: 1200px; margin: 0 auto; }
 
-      /* ============================================
-             LOCATION INFO CARDS
-             ============================================ */
-      .location-info {
-        display: grid;
-        grid-template-columns: repeat(3, 1fr);
-        gap: 20px;
-        margin-top: 32px;
-      }
-      .location-card {
-        background: var(--bg-card);
-        border: 1px solid var(--border-color);
-        border-radius: var(--border-radius-md);
-        padding: 24px 20px;
-        text-align: center;
-        box-shadow: var(--shadow-sm);
-        transition: all var(--transition-smooth);
-      }
-      .location-card:hover {
-        box-shadow: var(--shadow-md);
-        border-color: var(--accent-gold);
-        transform: translateY(-3px);
-      }
-      .location-card i {
-        font-size: 1.8rem;
-        color: var(--accent-gold);
-        margin-bottom: 10px;
-        display: block;
-      }
-      .location-card h4 {
-        font-family: var(--font-heading);
-        font-size: 1rem;
-        color: var(--text-primary);
-        margin-bottom: 8px;
-      }
-      .location-card p,
-      .location-card a {
-        color: var(--text-secondary);
-        font-size: 0.88rem;
-        line-height: 1.6;
-        text-decoration: none;
-        display: block;
-        transition: color var(--transition-fast);
-      }
-      .location-card a:hover {
-        color: var(--accent-gold);
-      }
+      /* LOCATION CARDS */
+      .location-info { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-top: 32px; }
+      .location-card { background: var(--bg-card); border: 1px solid var(--border-color); border-radius: var(--border-radius-md); padding: 24px 20px; text-align: center; box-shadow: var(--shadow-sm); transition: all var(--transition-smooth); }
+      .location-card:hover { box-shadow: var(--shadow-md); border-color: var(--accent-gold); transform: translateY(-3px); }
+      .location-card i { font-size: 1.8rem; color: var(--accent-gold); margin-bottom: 10px; display: block; }
+      .location-card h4 { font-family: var(--font-heading); font-size: 1rem; color: var(--text-primary); margin-bottom: 8px; }
+      .location-card p, .location-card a { color: var(--text-secondary); font-size: 0.88rem; line-height: 1.6; text-decoration: none; display: block; transition: color var(--transition-fast); }
+      .location-card a:hover { color: var(--accent-gold); }
 
-      /* ============================================
-             MENU LANGUAGE BAR
-             ============================================ */
-      .menu-lang-bar {
-        display: flex;
-        align-items: center;
-        justify-content: flex-end;
-        gap: 10px;
-        margin-bottom: 32px;
-        flex-wrap: wrap;
-      }
-      .menu-lang-label {
-        font-size: 0.85rem;
-        color: var(--text-muted);
-        font-weight: 600;
-        letter-spacing: 0.5px;
-      }
-      .menu-lang-btns {
-        display: flex;
-        gap: 8px;
-      }
-      html[dir="rtl"] .menu-lang-bar {
-        justify-content: flex-start;
-      }
+      /* MENU LANGUAGE BAR */
+      .menu-lang-bar { display: flex; align-items: center; justify-content: flex-end; gap: 10px; margin-bottom: 32px; flex-wrap: wrap; }
+      .menu-lang-label { font-size: 0.85rem; color: var(--text-muted); font-weight: 600; letter-spacing: 0.5px; }
+      .menu-lang-btns { display: flex; gap: 8px; }
+      html[dir="rtl"] .menu-lang-bar { justify-content: flex-start; }
 
-      /* ============================================
-             ANIMATIONS
-             ============================================ */
-      @keyframes fadeInUp {
-        from {
-          opacity: 0;
-          transform: translateY(40px);
-        }
-        to {
-          opacity: 1;
-          transform: translateY(0);
-        }
-      }
-      @keyframes fadeIn {
-        from {
-          opacity: 0;
-        }
-        to {
-          opacity: 1;
-        }
-      }
-      .animate-on-scroll {
-        opacity: 0;
-        transform: translateY(30px);
-        transition:
-          opacity 0.6s cubic-bezier(0.4, 0, 0.2, 1),
-          transform 0.6s cubic-bezier(0.4, 0, 0.2, 1);
-        will-change: transform, opacity;
-      }
-      .animate-on-scroll.animated {
-        opacity: 1;
-        transform: translateY(0);
-      }
+      /* ANIMATIONS */
+      @keyframes fadeInUp { from { opacity: 0; transform: translateY(40px); } to { opacity: 1; transform: translateY(0); } }
+      @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+      .animate-on-scroll { opacity: 0; transform: translateY(30px); transition: opacity 0.6s cubic-bezier(0.4, 0, 0.2, 1), transform 0.6s cubic-bezier(0.4, 0, 0.2, 1); will-change: transform, opacity; }
+      .animate-on-scroll.animated { opacity: 1; transform: translateY(0); }
 
-      /* Respect user's motion preference */
       @media (prefers-reduced-motion: reduce) {
-        *,
-        *::before,
-        *::after {
-          animation-duration: 0.01ms !important;
-          animation-iteration-count: 1 !important;
-          transition-duration: 0.01ms !important;
-        }
-        .food-card {
-          opacity: 1;
-          transform: none;
-        }
-        .animate-on-scroll {
-          opacity: 1;
-          transform: none;
-        }
-        .hero-logo-circle {
-          animation: none;
-        }
-        .hero-content {
-          animation: none;
-        }
+        *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
+        .food-card { opacity: 1; transform: none; }
+        .animate-on-scroll { opacity: 1; transform: none; }
+        .hero-logo-circle { animation: none; }
+        .hero-content { animation: none; }
       }
 
-      /* ============================================
-             RESPONSIVE BREAKPOINTS
-             ============================================ */
+      /* RESPONSIVE */
       @media (max-width: 1024px) {
-        .hero-content h1 {
-          font-size: 2.6rem;
-        }
-        .food-grid {
-          grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
-          gap: 18px;
-        }
-        .section-title {
-          font-size: 2.2rem;
-        }
-        .footer-grid {
-          gap: 32px;
-        }
+        .hero-content h1 { font-size: 2.6rem; }
+        .food-grid { grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 18px; }
+        .section-title { font-size: 2.2rem; }
+        .footer-grid { gap: 32px; }
       }
 
       @media (max-width: 768px) {
-        .hamburger {
-          display: block;
-        }
-        /* Hide lang buttons in navbar on mobile — they appear in menu-lang-bar */
-        .nav-actions .lang-btn {
-          display: none;
-        }
-        /* Mobile nav drawer — always slides in from the RIGHT in all languages */
-        .nav-links {
-          position: fixed;
-          top: 0;
-          right: 0;
-          left: auto;
-          transform: translateX(110%);
-          width: 280px;
-          height: 100vh;
-          background: var(--bg-nav);
-          flex-direction: column;
-          align-items: center;
-          padding: 90px 24px 30px;
-          gap: 4px;
-          transition: transform 0.28s cubic-bezier(0.4, 0, 0.2, 1);
-          box-shadow: var(--shadow-xl);
-          backdrop-filter: blur(20px);
-          -webkit-backdrop-filter: blur(20px);
-          z-index: 999;
-          overflow-y: auto;
-          will-change: transform;
-          -webkit-overflow-scrolling: touch;
-          direction: ltr;
-        }
-        /* RTL: drawer still comes from the RIGHT (not left) */
-        html[dir="rtl"] .nav-links {
-          right: 0;
-          left: auto;
-        }
-        /* Open state — higher specificity than any RTL rule above */
-        html .nav-links.open {
-          transform: translateX(0);
-        }
-        html[dir="rtl"] .nav-links.open {
-          transform: translateX(0);
-        }
-        .nav-links a {
-          display: block;
-          padding: 12px 16px;
-          font-size: 1.05rem;
-        }
-        /* Disable fixed bg-attachment on mobile (breaks on Android/iOS) */
-        .hero {
-          background-attachment: scroll;
-          min-height: 55vh;
-          padding: 80px 20px 36px;
-        }
-        .hero-content h1 {
-          font-size: 1.75rem;
-          margin-bottom: 10px;
-        }
-        .hero-content .tagline {
-          font-size: 0.8rem;
-          margin-bottom: 8px;
-          letter-spacing: 1.5px;
-        }
-        .hero-content p {
-          font-size: 0.88rem;
-          margin-bottom: 20px;
-        }
-        .btn {
-          padding: 12px 24px;
-          font-size: 0.9rem;
-        }
-        /* 2-column food grid on mobile */
-        .food-grid {
-          grid-template-columns: repeat(2, 1fr);
-          gap: 12px;
-        }
-        .food-card-img {
-          height: 160px;
-        }
-        .food-card-body {
-          padding: 14px;
-          gap: 6px;
-        }
-        .food-card-body h3 {
-          font-size: 1rem;
-        }
-        .food-card-body .food-desc {
-          font-size: 0.78rem;
-        }
-        .food-price {
-          font-size: 1.1rem;
-        }
-        .food-rating {
-          font-size: 0.78rem;
-        }
-        .section {
-          padding: 50px 16px;
-        }
-        .section-title {
-          font-size: 1.8rem;
-        }
-        .navbar {
-          height: 60px;
-          padding: 0 16px;
-        }
-        .nav-logo {
-          font-size: 1.2rem;
-        }
-        .nav-logo .logo-icon {
-          width: 34px;
-          height: 34px;
-          font-size: 1rem;
-        }
-        .filter-btn {
-          padding: 8px 14px;
-          font-size: 0.8rem;
-        }
-        .whatsapp-float {
-          width: 48px;
-          height: 48px;
-          font-size: 1.3rem;
-          bottom: 18px;
-          right: 18px;
-        }
-        html[dir="rtl"] .whatsapp-float {
-          right: 18px;
-          left: auto;
-        }
-        .hero-logo-circle {
-          width: 56px;
-          height: 56px;
-          font-size: 1.5rem;
-          margin-bottom: 14px;
-        }
-        /* Location info: stack */
-        .location-info {
-          grid-template-columns: 1fr;
-          gap: 14px;
-        }
-        /* Menu lang bar */
-        .menu-lang-bar {
-          justify-content: center;
-        }
-        /* Footer */
-        .footer {
-          padding: 48px 20px 0;
-        }
-        .footer-grid {
-          grid-template-columns: 1fr 1fr;
-          gap: 28px;
-        }
+        .hamburger { display: block; }
+        .nav-actions .lang-btn { display: none; }
+        .nav-links { position: fixed; top: 0; right: 0; left: auto; transform: translateX(110%); width: 280px; height: 100vh; background: var(--bg-nav); flex-direction: column; align-items: center; padding: 90px 24px 30px; gap: 4px; transition: transform 0.28s cubic-bezier(0.4, 0, 0.2, 1); box-shadow: var(--shadow-xl); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); z-index: 999; overflow-y: auto; will-change: transform; -webkit-overflow-scrolling: touch; direction: ltr; }
+        html[dir="rtl"] .nav-links { right: 0; left: auto; }
+        html .nav-links.open { transform: translateX(0); }
+        html[dir="rtl"] .nav-links.open { transform: translateX(0); }
+        .nav-links a { display: block; padding: 12px 16px; font-size: 1.05rem; }
+        .hero { background-attachment: scroll; min-height: 55vh; padding: 80px 20px 36px; }
+        .hero-content h1 { font-size: 1.75rem; margin-bottom: 10px; }
+        .hero-content .tagline { font-size: 0.8rem; margin-bottom: 8px; letter-spacing: 1.5px; }
+        .hero-content p { font-size: 0.88rem; margin-bottom: 20px; }
+        .btn { padding: 12px 24px; font-size: 0.9rem; }
+        .food-grid { grid-template-columns: repeat(2, 1fr); gap: 12px; }
+        .food-card-img { height: 160px; }
+        .food-card-body { padding: 14px; gap: 6px; }
+        .food-card-body h3 { font-size: 1rem; }
+        .food-card-body .food-desc { font-size: 0.78rem; }
+        .food-price { font-size: 1.1rem; }
+        .food-rating { font-size: 0.78rem; }
+        .section { padding: 50px 16px; }
+        .section-title { font-size: 1.8rem; }
+        .navbar { height: 60px; padding: 0 16px; }
+        .nav-logo { font-size: 1.2rem; }
+        .nav-logo .logo-icon { width: 34px; height: 34px; font-size: 1rem; }
+        .filter-btn { padding: 8px 14px; font-size: 0.8rem; }
+        .whatsapp-float { width: 48px; height: 48px; font-size: 1.3rem; bottom: 18px; right: 18px; }
+        html[dir="rtl"] .whatsapp-float { right: 18px; left: auto; }
+        .hero-logo-circle { width: 56px; height: 56px; font-size: 1.5rem; margin-bottom: 14px; }
+        .location-info { grid-template-columns: 1fr; gap: 14px; }
+        .menu-lang-bar { justify-content: center; }
+        .footer { padding: 48px 20px 0; }
+        .footer-grid { grid-template-columns: 1fr 1fr; gap: 28px; }
       }
 
       @media (max-width: 480px) {
-        .hero {
-          min-height: 50vh;
-          padding: 72px 16px 30px;
-        }
-        .hero-content h1 {
-          font-size: 1.6rem;
-        }
-        .hero-buttons {
-          flex-direction: column;
-          align-items: center;
-          gap: 10px;
-        }
-        .btn {
-          width: 100%;
-          text-align: center;
-        }
-        .filter-buttons {
-          gap: 6px;
-        }
-        .filter-btn {
-          padding: 7px 11px;
-          font-size: 0.75rem;
-        }
-        .contact-grid {
-          grid-template-columns: 1fr;
-        }
-        /* Single column for very small screens */
-        .food-grid {
-          grid-template-columns: repeat(2, 1fr);
-          gap: 10px;
-        }
-        .food-card-img {
-          height: 130px;
-        }
-        /* Footer single column */
-        .footer {
-          padding: 40px 16px 0;
-        }
-        .footer-grid {
-          grid-template-columns: 1fr;
-          gap: 32px;
-          text-align: center;
-        }
-        html[dir="rtl"] .footer-grid {
-          text-align: center;
-        }
-        .footer-desc {
-          max-width: 100%;
-        }
-        .footer-social {
-          justify-content: center;
-        }
-        .footer-column h4::after {
-          left: 50%;
-          transform: translateX(-50%);
-        }
-        html[dir="rtl"] .footer-column h4::after {
-          left: 50%;
-          right: auto;
-          transform: translateX(-50%);
-        }
-        .footer-bottom {
-          justify-content: center;
-          text-align: center;
-        }
-        .footer-column ul li a,
-        .footer-column ul li span {
-          justify-content: center;
-        }
-        /* Location info */
-        .location-info {
-          grid-template-columns: 1fr;
-        }
-        /* Menu lang bar */
-        .menu-lang-btns {
-          gap: 6px;
-        }
-        .menu-lang-btns .lang-btn {
-          padding: 7px 12px;
-          font-size: 0.78rem;
-        }
+        .hero { min-height: 50vh; padding: 72px 16px 30px; }
+        .hero-content h1 { font-size: 1.6rem; }
+        .hero-buttons { flex-direction: column; align-items: center; gap: 10px; }
+        .btn { width: 100%; text-align: center; }
+        .filter-buttons { gap: 6px; }
+        .filter-btn { padding: 7px 11px; font-size: 0.75rem; }
+        .contact-grid { grid-template-columns: 1fr; }
+        .food-grid { grid-template-columns: repeat(2, 1fr); gap: 10px; }
+        .food-card-img { height: 130px; }
+        .footer { padding: 40px 16px 0; }
+        .footer-grid { grid-template-columns: 1fr; gap: 32px; text-align: center; }
+        html[dir="rtl"] .footer-grid { text-align: center; }
+        .footer-desc { max-width: 100%; }
+        .footer-social { justify-content: center; }
+        .footer-column h4::after { left: 50%; transform: translateX(-50%); }
+        html[dir="rtl"] .footer-column h4::after { left: 50%; right: auto; transform: translateX(-50%); }
+        .footer-bottom { justify-content: center; text-align: center; }
+        .footer-column ul li a, .footer-column ul li span { justify-content: center; }
+        .location-info { grid-template-columns: 1fr; }
+        .menu-lang-btns { gap: 6px; }
+        .menu-lang-btns .lang-btn { padding: 7px 12px; font-size: 0.78rem; }
       }
 
       @media (max-width: 768px) {
-        .footer-logo {
-          display: flex;
-          flex-direction: column;
-          align-items: center;
-          justify-content: center;
-          text-align: center;
-        }
-
-        .footer-name {
-          display: block;
-          text-align: center;
-          width: 100%;
-        }
-      }
-
-      @media (max-width: 768px) {
-        .footer-column {
-          text-align: center;
-        }
-
-        .footer-column h4 {
-          text-align: center;
-        }
-
-        .footer-column ul {
-          padding: 0;
-          margin: 0;
-          list-style: none;
-        }
-
-        .footer-column ul li {
-          display: flex;
-          justify-content: center;
-          align-items: center;
-          text-align: center;
-          margin-bottom: 12px;
-        }
-
-        .footer-column ul li a,
-        .footer-column ul li span {
-          display: flex;
-          align-items: center;
-          justify-content: center;
-          gap: 8px;
-          text-align: center;
-        }
+        .footer-logo { display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; }
+        .footer-name { display: block; text-align: center; width: 100%; }
+        .footer-column { text-align: center; }
+        .footer-column h4 { text-align: center; }
+        .footer-column ul { padding: 0; margin: 0; list-style: none; }
+        .footer-column ul li { display: flex; justify-content: center; align-items: center; text-align: center; margin-bottom: 12px; }
+        .footer-column ul li a, .footer-column ul li span { display: flex; align-items: center; justify-content: center; gap: 8px; text-align: center; }
       }
     </style>
   </head>
   <body>
-    <!-- ============================================
-    NAVIGATION BAR
-    ============================================ -->
-    <nav
-      class="navbar"
-      id="navbar"
-      role="navigation"
-      aria-label="Main navigation"
-    >
+    <!-- NAVIGATION BAR -->
+    <nav class="navbar" id="navbar" role="navigation" aria-label="Main navigation">
       <a href="#home" class="nav-logo" aria-label="Hacibaba Restaurant Home">
         <div style="display: flex; align-items: center; gap: 10px">
-          <img
-            src="img/HaciBaba.png"
-            alt="Haci Baba Fast Food Logo"
-            style="
-              height: 50px;
-              width: auto;
-              display: block;
-              border-radius: 50%;
-            "
-          />
+          <img src="img/HaciBaba.png" alt="Haci Baba Fast Food Logo" style="height: 50px; width: auto; display: block; border-radius: 50%" />
         </div>
       </a>
 
       <ul class="nav-links" id="navLinks" role="menubar">
-        <li role="none">
-          <a
-            href="#home"
-            role="menuitem"
-            data-lang-en="Home"
-            data-lang-ar="الرئيسية"
-            data-lang-ku="سەرەکی"
-            >Home</a
-          >
-        </li>
-        <li role="none">
-          <a
-            href="#menu"
-            role="menuitem"
-            data-lang-en="Menu"
-            data-lang-ar="قائمة الطعام"
-            data-lang-ku="مێنیو"
-            >Menu</a
-          >
-        </li>
-        <li role="none">
-          <a
-            href="#location"
-            role="menuitem"
-            data-lang-en="Location"
-            data-lang-ar="الموقع"
-            data-lang-ku="جهێ مە"
-            >Location</a
-          >
-        </li>
+        <li role="none"><a href="#home" role="menuitem" data-lang-en="Home" data-lang-ar="الرئيسية" data-lang-ku="سەرەکی">Home</a></li>
+        <li role="none"><a href="#menu" role="menuitem" data-lang-en="Menu" data-lang-ar="قائمة الطعام" data-lang-ku="مێنیو">Menu</a></li>
+        <li role="none"><a href="#location" role="menuitem" data-lang-en="Location" data-lang-ar="الموقع" data-lang-ku="جهێ مە">Location</a></li>
       </ul>
 
       <div class="nav-actions">
-        <button
-          class="lang-btn active"
-          data-lang="en"
-          aria-label="Switch to English"
-          title="English"
-        >
-          EN
-        </button>
-        <button
-          class="lang-btn"
-          data-lang="ar"
-          aria-label="Switch to Arabic"
-          title="العربية"
-        >
-          AR
-        </button>
-        <button
-          class="lang-btn"
-          data-lang="ku"
-          aria-label="Switch to Kurdish"
-          title="کوردی"
-        >
-          KU
-        </button>
-
-        <button
-          class="dark-toggle"
-          id="darkToggle"
-          aria-label="Toggle dark mode"
-          title="Toggle dark/light mode"
-        >
-          <i class="fas fa-moon"></i>
-        </button>
-
-        <button
-          class="hamburger"
-          id="hamburger"
-          aria-label="Toggle menu"
-          aria-expanded="false"
-        >
-          <i class="fas fa-bars"></i>
-        </button>
+        <button class="lang-btn active" data-lang="en" aria-label="Switch to English" title="English">EN</button>
+        <button class="lang-btn" data-lang="ar" aria-label="Switch to Arabic" title="العربية">AR</button>
+        <button class="lang-btn" data-lang="ku" aria-label="Switch to Kurdish" title="کوردی">KU</button>
+        <button class="dark-toggle" id="darkToggle" aria-label="Toggle dark mode" title="Toggle dark/light mode"><i class="fas fa-moon"></i></button>
+        <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false"><i class="fas fa-bars"></i></button>
       </div>
     </nav>
 
-    <!-- ============================================
-    HERO SECTION
-    ============================================ -->
+    <!-- HERO -->
     <section class="hero" id="home">
       <div class="hero-content">
         <div class="hero-logo-circle">
-          <img
-            src="img/HaciBaba.png"
-            alt="Haci Baba Fast Food Logo"
-            style="
-              height: 120px;
-              width: 180px;
-              object-fit: cover;
-              border-radius: 50%;
-            "
-          />
+          <img src="img/HaciBaba.png" alt="Haci Baba Fast Food Logo" style="height: 120px; width: 180px; object-fit: cover; border-radius: 50%" />
         </div>
         <br />
-        <p
-          class="tagline"
-          data-lang-en="★ Welcome to ★"
-          data-lang-ar="★ أهلاً بك في ★"
-          data-lang-ku="★ بخێرهاتی بۆ ★"
-        >
-          ★ Welcome to ★
-        </p>
-        <h1
-          data-lang-en="Hacibaba Restaurant"
-          data-lang-ar="مطعم حەجي بابا"
-          data-lang-ku="خوارنگەها حەجی بابا"
-        >
-          Hacibaba Restaurant
-        </h1>
+        <p class="tagline" data-lang-en="★ Welcome to ★" data-lang-ar="★ أهلاً بك في ★" data-lang-ku="★ بخێرهاتی بۆ ★">★ Welcome to ★</p>
+        <h1 data-lang-en="Hacibaba Restaurant" data-lang-ar="مطعم حەجي بابا" data-lang-ku="خوارنگەها حەجی بابا">Hacibaba Restaurant</h1>
         <br />
         <div class="hero-buttons">
-          <a
-            href="#menu"
-            class="btn btn-primary"
-            data-lang-en="Explore Our Menu"
-            data-lang-ar="استكشف قائمتنا"
-            data-lang-ku="مێنیوو"
-            >Explore Our Menu</a
-          >
+          <a href="#menu" class="btn btn-primary" data-lang-en="Explore Our Menu" data-lang-ar="استكشف قائمتنا" data-lang-ku="مێنیوو">Explore Our Menu</a>
         </div>
       </div>
     </section>
 
-    <!-- ============================================
-MENU SECTION
-============================================ -->
+    <!-- MENU -->
     <section class="section" id="menu">
-      <!-- Language Selector Bar -->
-      <div
-        class="menu-lang-bar animate-on-scroll"
-        style="
-          display: flex;
-          justify-content: center;
-          align-items: center;
-          gap: 12px;
-          direction: ltr;
-          flex-wrap: wrap;
-          text-align: center;
-        "
-      >
-        <div
-          class="menu-lang-btns"
-          style="
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            gap: 10px;
-            direction: ltr;
-          "
-        >
-          <button
-            class="lang-btn active"
-            data-lang="en"
-            aria-label="Switch to English"
-            title="English"
-          >
-            English
-          </button>
-          <button
-            class="lang-btn"
-            data-lang="ar"
-            aria-label="Switch to Arabic"
-            title="العربية"
-          >
-            Arabic
-          </button>
-          <button
-            class="lang-btn"
-            data-lang="ku"
-            aria-label="Switch to Kurdish"
-            title="کوردی"
-          >
-            Kurdish
-          </button>
+      <div class="menu-lang-bar animate-on-scroll" style="display: flex; justify-content: center; align-items: center; gap: 12px; direction: ltr; flex-wrap: wrap; text-align: center">
+        <div class="menu-lang-btns" style="display: flex; justify-content: center; align-items: center; gap: 10px; direction: ltr">
+          <button class="lang-btn active" data-lang="en" aria-label="Switch to English" title="English">English</button>
+          <button class="lang-btn" data-lang="ar" aria-label="Switch to Arabic" title="العربية">Arabic</button>
+          <button class="lang-btn" data-lang="ku" aria-label="Switch to Kurdish" title="کوردی">Kurdish</button>
         </div>
       </div>
 
       <div class="section-header animate-on-scroll">
-        <h2
-          class="section-title"
-          data-lang-en="Menu"
-          data-lang-ar="قائمة"
-          data-lang-ku="مێنیوو"
-        >
-          Menu
-        </h2>
+        <h2 class="section-title" data-lang-en="Menu" data-lang-ar="قائمة" data-lang-ku="مێنیوو">Menu</h2>
       </div>
 
-      <!-- Category Filter Buttons -->
       <div class="filter-buttons animate-on-scroll" id="filterButtons">
-        <button
-          class="filter-btn active"
-          data-filter="grilled-meats"
-          data-lang-en="Grilled Meats"
-          data-lang-ar="مشويات"
-          data-lang-ku="بژارتی"
-        >
-          Grilled Meats
-        </button>
-        <button
-          class="filter-btn"
-          data-filter="fast-food"
-          data-lang-en="Fast Food"
-          data-lang-ar="الوجبات السريعة"
-          data-lang-ku="خوارنێت بلەز"
-        >
-          Fast Food
-        </button>
+        <button class="filter-btn active" data-filter="grilled-meats" data-lang-en="Grilled Meats" data-lang-ar="مشويات" data-lang-ku="بژارتی">Grilled Meats</button>
+        <button class="filter-btn" data-filter="fast-food" data-lang-en="Fast Food" data-lang-ar="الوجبات السريعة" data-lang-ku="خوارنێت بلەز">Fast Food</button>
+        <button class="filter-btn" data-filter="drinks" data-lang-en="Drinks" data-lang-ar="المشروبات" data-lang-ku="خواردنەوە">Drinks</button>
       </div>
 
-      <!-- Food Cards Grid -->
-      <div class="food-grid" id="foodGrid">
-        <!-- Dynamically populated by JavaScript -->
-      </div>
+      <div class="food-grid" id="foodGrid"></div>
     </section>
 
-    <!-- ============================================
-LOCATION / MAP SECTION
-============================================ -->
+    <!-- LOCATION -->
     <section class="location-section" id="location">
       <div class="location-inner">
         <div class="section-header animate-on-scroll">
-          <h2
-            class="section-title"
-            data-lang-en="Find Us"
-            data-lang-ar="موقعنا"
-            data-lang-ku="جهێ مە"
-          >
-            Find Us
-          </h2>
+          <h2 class="section-title" data-lang-en="Find Us" data-lang-ar="موقعنا" data-lang-ku="جهێ مە">Find Us</h2>
         </div>
         <div class="map-container animate-on-scroll">
-          <!-- Replace the src with your actual Google Maps embed link -->
           <iframe
             src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3180.49040635835!2d42.68236666903678!3d37.14103707586026!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4009190052ba3e43%3A0xefd8e0a2b332f38b!2sHaci%20baba%20Rest!5e0!3m2!1sen!2siq!4v1779113707025!5m2!1sen!2siq"
-            width="800"
-            height="600"
-            style="border: 0"
-            allowfullscreen=""
-            loading="lazy"
-            referrerpolicy="no-referrer-when-downgrade"
-          ></iframe>
+            width="800" height="600" style="border: 0" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
         </div>
 
-        <!-- Location Info Cards -->
         <div class="location-info animate-on-scroll">
           <div class="location-card">
             <i class="fas fa-map-marker-alt"></i>
-            <h4
-              data-lang-en="Our Address"
-              data-lang-ar="عنواننا"
-              data-lang-ku="ناڤ و نیشان"
-            >
-              Our Address
-            </h4>
-            <p
-              data-lang-en="زاخو/ سیکا تاری نیزیک قشلا زاخو"
-              data-lang-ar="زاخو/ سیکا تاری نیزیک قشلا زاخو"
-              data-lang-ku="زاخو/ سیکا تاری نیزیک قشلا زاخو"
-            >
-              123 Gourmet Avenue, Culinary District
-            </p>
+            <h4 data-lang-en="Our Address" data-lang-ar="عنواننا" data-lang-ku="ناڤ و نیشان">Our Address</h4>
+            <p data-lang-en="زاخو/ سیکا تاری نیزیک قشلا زاخو" data-lang-ar="زاخو/ سیکا تاری نیزیک قشلا زاخو" data-lang-ku="زاخو/ سیکا تاری نیزیک قشلا زاخو">123 Gourmet Avenue, Culinary District</p>
           </div>
           <div class="location-card">
             <i class="fas fa-clock"></i>
-            <h4
-              data-lang-en="Opening Hours"
-              data-lang-ar="ساعات العمل"
-              data-lang-ku="دەمێت ڤەکری"
-            >
-              Opening Hours
-            </h4>
+            <h4 data-lang-en="Opening Hours" data-lang-ar="ساعات العمل" data-lang-ku="دەمێت ڤەکری">Opening Hours</h4>
             <p>10:00Am – 1:00Am</p>
           </div>
           <div class="location-card">
             <i class="fas fa-phone-alt"></i>
-            <h4
-              data-lang-en="Phone Number"
-              data-lang-ar="رقم الهاتف"
-              data-lang-ku="ژمارا تەلەفۆنێ"
-            >
-              Phone Number
-            </h4>
+            <h4 data-lang-en="Phone Number" data-lang-ar="رقم الهاتف" data-lang-ku="ژمارا تەلەفۆنێ">Phone Number</h4>
             <a href="tel:+1234567890">07507656693</a>
           </div>
         </div>
       </div>
     </section>
-    <!-- ============================================
-FOOTER - REFACTORED
-============================================ -->
+
+    <!-- FOOTER -->
     <footer class="footer">
-      <div
-        class="footer-grid"
-        style="
-          display: flex;
-          flex-direction: column;
-          align-items: center;
-          text-align: center;
-          gap: 20px;
-        "
-      >
-        <!-- Brand Column -->
-        <div
-          class="footer-column"
-          style="
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            gap: 12px;
-          "
-        >
-          <div
-            class="footer-logo"
-            style="
-              display: flex;
-              flex-direction: column;
-              align-items: center;
-              gap: 8px;
-            "
-          >
-            <img
-              src="img/HaciBaba.png"
-              alt="Haci Baba Fast Food Logo"
-              style="
-                height: 80px;
-                width: 100px;
-                object-fit: cover;
-                border-radius: 50%;
-              "
-            />
-            <span
-              class="footer-name"
-              data-lang-en="Haci Baba Fast Food"
-              data-lang-ar="Haci Baba Fast Food"
-              data-lang-ku="Haci Baba Fast Food"
-              >Haci Baba Fast Food</span
-            >
+      <div class="footer-grid" style="display: flex; flex-direction: column; align-items: center; text-align: center; gap: 20px">
+        <div class="footer-column" style="display: flex; flex-direction: column; align-items: center; gap: 12px">
+          <div class="footer-logo" style="display: flex; flex-direction: column; align-items: center; gap: 8px">
+            <img src="img/HaciBaba.png" alt="Haci Baba Fast Food Logo" style="height: 80px; width: 100px; object-fit: cover; border-radius: 50%" />
+            <span class="footer-name" data-lang-en="Haci Baba Fast Food" data-lang-ar="Haci Baba Fast Food" data-lang-ku="Haci Baba Fast Food">Haci Baba Fast Food</span>
           </div>
-
-          <div
-            class="footer-social"
-            style="
-              display: flex;
-              align-items: center;
-              justify-content: center;
-              gap: 16px;
-            "
-          >
-            <a href="https://www.instagram.com/hacibabafastfood?igsh=MXZyZWI5cWZmejVkZw==" aria-label="Instagram" title="Instagram">
-              <i class="fab fa-instagram"></i>
-            </a>
-
-            <a href="https://www.tiktok.com/@hacibaba.rest?_r=1&_t=ZS-96UdxQf83iH" aria-label="TikTok" title="TikTok">
-              <i class="fab fa-tiktok"></i>
-            </a>
-
-            <a
-              href="https://snapchat.com/t/2cKeYZFj"
-              aria-label="Snapchat"
-              title="Snapchat"
-            >
-              <i class="fab fa-snapchat"></i>
-            </a>
-
-          
+          <div class="footer-social" style="display: flex; align-items: center; justify-content: center; gap: 16px">
+            <a href="https://www.instagram.com/hacibabafastfood?igsh=MXZyZWI5cWZmejVkZw==" aria-label="Instagram" title="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="https://www.tiktok.com/@hacibaba.rest?_r=1&_t=ZS-96UdxQf83iH" aria-label="TikTok" title="TikTok"><i class="fab fa-tiktok"></i></a>
+            <a href="https://snapchat.com/t/2cKeYZFj" aria-label="Snapchat" title="Snapchat"><i class="fab fa-snapchat"></i></a>
           </div>
         </div>
       </div>
-      <!-- /.footer-grid -->
 
       <hr class="footer-divider" />
 
-      <div
-        class="footer-bottom"
-        style="
-          display: flex;
-          flex-direction: column;
-          align-items: center;
-          text-align: center;
-          gap: 6px;
-        "
-      >
-        <p>
-          &copy; <span id="currentYear">2026</span>
-          <span>Hacibaba Restaurant. All rights reserved.</span>
-        </p>
-        <p>
-          Designed by
-          <a
-            href="https://janansabah.github.io/PORTFOLIO/"
-            style="
-              color: var(--accent-gold);
-              text-decoration: none;
-              font-weight: 600;
-            "
-            >Janan Sabah</a
-          >
-        </p>
+      <div class="footer-bottom" style="display: flex; flex-direction: column; align-items: center; text-align: center; gap: 6px">
+        <p>&copy; <span id="currentYear">2026</span> <span>Hacibaba Restaurant. All rights reserved.</span></p>
+        <p>Designed by <a href="https://janansabah.github.io/PORTFOLIO/" style="color: var(--accent-gold); text-decoration: none; font-weight: 600">Janan Sabah</a></p>
       </div>
     </footer>
 
-    <!-- ============================================
-JAVASCRIPT
-============================================ -->
     <script>
-      // ⚡ Apply dark mode immediately (before font-awesome loads) to prevent flash
       (function () {
         const saved = localStorage.getItem("royalFeastDarkMode");
-        if (saved === "dark") {
-          document.body.classList.add("dark-mode");
-        }
-        // Remove the FOUC-prevention class now that body has the real class
+        if (saved === "dark") document.body.classList.add("dark-mode");
         document.documentElement.classList.remove("dark-mode-pending");
       })();
     </script>
@@ -1992,194 +479,38 @@ JAVASCRIPT
       (function () {
         // ============================================
         // FOOD DATA
+        // For the 5 new items (ids 19-23): paste your Google image link
+        // into the image: "" field (right-click image > Copy image address).
+        // If a link is empty or broken, a fork-and-knife icon shows instead.
         // ============================================
         const foodItems = [
+          { id: 1, category: "grilled-meats", badgeClass: "مشويات", image: "img/9000 كباب.jpg", price: "8,000", nameEn: "Kebab", nameAr: "كباب", nameKu: "كباب" },
+          { id: 2, category: "grilled-meats", badgeClass: "مشويات", image: "img/تكة مريشك 8000.jpg", price: "7,000", nameEn: "Chicken Tikka", nameAr: "تكة دجاج", nameKu: " تكە مريشك" },
+          { id: 3, category: "grilled-meats", badgeClass: "مشويات", image: "img/تكة كوشت 12000.jpg", price: "10,000", nameEn: "Meat Tikka", nameAr: "تكة لحم", nameKu: "تكە كوشت" },
+          { id: 4, category: "grilled-meats", badgeClass: "مشويات", image: "img/جنك 7000.jpg", price: "6,000", nameEn: "chicken wings", nameAr: "اجنحة دجاج", nameKu: "جەنگێ مریشکێ" },
+          { id: 5, category: "grilled-meats", badgeClass: "مشويات", image: "img/12000 قلي سيل.jpg", price: "12,000", nameEn: "Griddle tava", nameAr: "صاج الطاوه", nameKu: "قلي سيل" },
+          { id: 6, category: "grilled-meats", badgeClass: "مشويات", image: "img/مريشكا شه‌وه‌یی  داخل 16 هزارا یه.jpg", price: "16,000", nameEn: "Grilled chicken (Dine-in)", nameAr: " دجاج مشوي داخل", nameKu: "مریشکا شەویی داخل" },
+          { id: 7, category: "grilled-meats", badgeClass: "مشويات", image: "img/مريشكا شه‌وه‌یی  داخل 16 هزارا یه.jpg", price: "8,000", nameEn: "Half Grilled chicken", nameAr: "نصف دجاج مشوي", nameKu: "نیف مریشکا شەویی" },
+          { id: 8, category: "grilled-meats", badgeClass: "مشويات", image: "img/تكة ميلاك 9000.jpg", price: "8,000", nameEn: "Milak Tikka", nameAr: "تكة معلاق", nameKu: "تكە ميلاك" },
+          { id: 9, category: "grilled-meats", badgeClass: "مشويات", image: "img/لفة كباب 4000.jpg", price: "1,500", nameEn: "Kebab Wrap", nameAr: "لفة كباب", nameKu: "لفه كباب" },
+          { id: 10, category: "fast-food", badgeClass: "badge-fast", image: "img/لفه کریسبی 5000.jpg", price: "5,000", nameEn: "Crispy Wrap", nameAr: "لفة كرسبي", nameKu: "لفة کریسبی" },
+          { id: 11, category: "fast-food", badgeClass: "badge-fast", image: "img/ماعون كريسبي 8000.jpg", price: "7,000", nameEn: "Crispy Meal", nameAr: "ماعون كرسبي", nameKu: "ماعون كريسبي" },
+          { id: 12, category: "fast-food", badgeClass: "badge-fast", image: "img/بركر كريسبي 5000.jpg", price: "4,000", nameEn: "Crispy Burger", nameAr: "برجر كرسبي", nameKu: "بورگەر كريسبي" },
+          { id: 13, category: "fast-food", badgeClass: "badge-fast", image: "img/بركر كوشت 6000.jpg", price: "4,500", nameEn: "Meat Burger", nameAr: "برجر لحم", nameKu: "بورگەر كوشت" },
+          { id: 14, category: "fast-food", badgeClass: "badge-fast", image: "img/بركر حجي بابا 9000.jpg", price: "8,000", nameEn: "Hajji Baba Burger", nameAr: "برجر حجي بابا", nameKu: "بورگەر حجي بابا" },
+          { id: 15, category: "fast-food", badgeClass: "badge-fast", image: "img/مریشکا کریبسی 16000.jpg", price: "18,000", nameEn: "Chicken Crispy (Dine-in)", nameAr: "مریشکا کریبسی داخل", nameKu: "مریشکا کریبسی داخل" },
+          { id: 16, category: "fast-food", badgeClass: "badge-fast", image: "img/finger.jpg", price: "2,000 - 5,000", nameEn: "Finger Meal", nameAr: "ماعون فنكر", nameKu: "ماعون فینگره" },
+          { id: 17, category: "fast-food", badgeClass: "badge-fast", image: "img/rezo.jpg", price: "5,000", nameEn: "Rizoo", nameAr: "ريزوو", nameKu: "ريزوو" },
+          { id: 18, category: "fast-food", badgeClass: "badge-fast", image: "img/میدیا ئیك لیب 500.jpg", price: "500", nameEn: "mussels", nameAr: "بلح البحر", nameKu: "میدیا" },
+
           // -------------------- NEW ITEMS --------------------
-          {
-            id: 1,
-            category: "grilled-meats",
-            badgeClass: "مشويات",
-            image: "img/9000 كباب.jpg",
-            price: "8,000",
-            nameEn: "Kebab",
-            nameAr: "كباب",
-            nameKu: "كباب",
-          },
-          {
-            id: 2,
-            category: "grilled-meats",
-            badgeClass: "مشويات",
-            image: "img/تكة مريشك 8000.jpg",
-            price: "7,000",
-            nameEn: "Chicken Tikka",
-            nameAr: "تكة دجاج",
-            nameKu: " تكە مريشك",
-          },
-          {
-            id: 3,
-            category: "grilled-meats",
-            badgeClass: "مشويات",
-            image: "img/تكة كوشت 12000.jpg",
-            price: "10,000",
-            nameEn: "Meat Tikka",
-            nameAr: "تكة لحم",
-            nameKu: "تكە كوشت",
-          },
-          {
-            id: 4,
-            category: "grilled-meats",
-            badgeClass: "مشويات",
-            image: "img/جنك 7000.jpg",
-            price: "6,000",
-            nameEn: "chicken wings",
-            nameAr: "اجنحة دجاج",
-            nameKu: "جەنگێ مریشکێ",
-          },
-          {
-            id: 5,
-            category: "grilled-meats",
-            badgeClass: "مشويات",
-            image: "img/12000 قلي سيل.jpg",
-            price: "12,000",
-            nameEn: "Griddle tava",
-            nameAr: "صاج الطاوه",
-            nameKu: "قلي سيل",
-          },
-          {
-            id: 6,
-            category: "grilled-meats",
-            badgeClass: "مشويات",
-            image: "img/مريشكا شه‌وه‌یی  داخل 16 هزارا یه.jpg",
-            price: "16,000",
-            nameEn: "Grilled chicken (Dine-in)",
-            nameAr: " دجاج مشوي داخل",
-            nameKu: "مریشکا شەویی داخل",
-          },
-          {
-            id: 7,
-            category: "grilled-meats",
-            badgeClass: "مشويات",
-            image: "img/مريشكا شه‌وه‌یی  داخل 16 هزارا یه.jpg",
-            price: "8,000",
-            nameEn: "Half Grilled chicken",
-            nameAr: "نصف دجاج مشوي",
-            nameKu: "نیف مریشکا شەویی",
-          },
-          {
-            id: 8,
-            category: "grilled-meats",
-            badgeClass: "مشويات",
-            image: "img/تكة ميلاك 9000.jpg",
-            price: "8,000",
-            nameEn: "Milak Tikka",
-            nameAr: "تكة معلاق",
-            nameKu: "تكە ميلاك",
-          },
-          {
-            id: 9,
-            category: "grilled-meats",
-            badgeClass: "مشويات",
-            image: "img/لفة كباب 4000.jpg",
-            price: "1,500",
-            nameEn: "Kebab Wrap",
-            nameAr: "لفة كباب",
-            nameKu: "لفه كباب",
-          },
-          {
-            id: 10,
-            category: "fast-food",
-            badgeClass: "badge-fast",
-            image: "img/لفه کریسبی 5000.jpg",
-            price: "5,000",
-            nameEn: "Crispy Wrap",
-            nameAr: "لفة كرسبي",
-            nameKu: "لفة کریسبی",
-          },
-          {
-            id: 11,
-            category: "fast-food",
-            badgeClass: "badge-fast",
-            image: "img/ماعون كريسبي 8000.jpg",
-            price: "7,000",
-            nameEn: "Crispy Meal",
-            nameAr: "ماعون كرسبي",
-            nameKu: "ماعون كريسبي",
-          },
-          {
-            id: 12,
-            category: "fast-food",
-            badgeClass: "badge-fast",
-            image: "img/بركر كريسبي 5000.jpg",
-            price: "4,000",
-            nameEn: "Crispy Burger",
-            nameAr: "برجر كرسبي",
-            nameKu: "بورگەر كريسبي",
-          },
-          {
-            id: 13,
-            category: "fast-food",
-            badgeClass: "badge-fast",
-            image: "img/بركر كوشت 6000.jpg",
-            price: "4,500",
-            nameEn: "Meat Burger",
-            nameAr: "برجر لحم",
-            nameKu: "بورگەر كوشت",
-          },
-          {
-            id: 14,
-            category: "fast-food",
-            badgeClass: "badge-fast",
-            image: "img/بركر حجي بابا 9000.jpg",
-            price: "8,000",
-            nameEn: "Hajji Baba Burger",
-            nameAr: "برجر حجي بابا",
-            nameKu: "بورگەر حجي بابا",
-          },
-          {
-            id: 15,
-            category: "fast-food",
-            badgeClass: "badge-fast",
-            image: "img/مریشکا کریبسی 16000.jpg",
-            price: "18,000",
-            nameEn: "Chicken Crispy (Dine-in)",
-            nameAr: "مریشکا کریبسی داخل",
-            nameKu: "مریشکا کریبسی داخل",
-          },
-          {
-            id: 16,
-            category: "fast-food",
-            badgeClass: "badge-fast",
-            image: "img/finger.jpg",
-            price: "2,000 - 5,000",
-            nameEn: "Finger Meal",
-            nameAr: "ماعون فنكر",
-            nameKu: "ماعون فینگره",
-          },
-          {
-            id: 17,
-            category: "fast-food",
-            badgeClass: "badge-fast",
-            image: "img/rezo.jpg",
-            price: "5,000",
-            nameEn: "Rizoo",
-            nameAr: "ريزوو",
-            nameKu: "ريزوو",
-          },
-          {
-            id: 18,
-            category: "fast-food",
-            badgeClass: "badge-fast",
-            image: "img/میدیا ئیك لیب 500.jpg",
-            price: "500",
-            nameEn: "mussels",
-            nameAr: "بلح البحر",
-            nameKu: "میدیا",
-          },
+          { id: 19, category: "grilled-meats", badgeClass: "مشويات", image: "", price: "2,000", nameEn: "Milak Wrap", nameAr: "لفة معلاق", nameKu: "لەفە میلاک" },
+          { id: 20, category: "grilled-meats", badgeClass: "مشويات", image: "", price: "1,500", nameEn: "Chicken Tikka Wrap", nameAr: "لفة تكة دجاج", nameKu: "لەفە تكە مریشک" },
+          { id: 21, category: "fast-food", badgeClass: "badge-fast", image: "", price: "6,000", nameEn: "Biase Box", nameAr: "بوكس بياسي", nameKu: "بوکسا بیاسێ" },
+          { id: 22, category: "drinks", badgeClass: "badge-drink", image: "", price: "500", nameEn: "Pepsi", nameAr: "بيبسي", nameKu: "بێبسی" },
+          { id: 23, category: "drinks", badgeClass: "badge-drink", image: "", price: "250", nameEn: "Water", nameAr: "ماء", nameKu: "ئاڤ" },
         ];
 
-        // ============================================
-        // DOM REFERENCES (cached once at startup)
-        // ============================================
         const foodGrid = document.getElementById("foodGrid");
         const filterButtonsContainer = document.getElementById("filterButtons");
         const darkToggle = document.getElementById("darkToggle");
@@ -2189,31 +520,19 @@ JAVASCRIPT
         const langButtons = document.querySelectorAll(".lang-btn");
         const htmlElement = document.documentElement;
         const currentYearSpan = document.getElementById("currentYear");
+        const translatableEls = Array.from(document.querySelectorAll("[data-lang-en]"));
 
-        // Pre-cache all translatable elements (avoids repeated DOM query on every lang switch)
-        const translatableEls = Array.from(
-          document.querySelectorAll("[data-lang-en]"),
-        );
+        if (currentYearSpan) currentYearSpan.textContent = new Date().getFullYear();
 
-        // Set current year in footer
-        if (currentYearSpan)
-          currentYearSpan.textContent = new Date().getFullYear();
-
-        // ============================================
-        // STATE
-        // ============================================
-        let currentLanguage = "en"; // 'en' | 'ar' | 'ku'
+        let currentLanguage = "en";
         let activeFilter = "all";
         let searchQuery = "";
 
-        // ============================================
-        // LANGUAGE SWITCHING (uses pre-cached elements)
-        // ============================================
+        // LANGUAGE SWITCHING
         function switchLanguage(lang, force) {
           if (!force && lang === currentLanguage) return;
           currentLanguage = lang;
 
-          // Close mobile menu before switching dir (prevents visual glitch)
           if (navLinks.classList.contains("open")) {
             navLinks.classList.remove("open");
             hamburger.setAttribute("aria-expanded", "false");
@@ -2228,22 +547,15 @@ JAVASCRIPT
             htmlElement.setAttribute("lang", "en");
           }
 
-          // Batch update all translatable elements using cached list
           for (const el of translatableEls) {
-            const text =
-              el.getAttribute(`data-lang-${lang}`) ||
-              el.getAttribute("data-lang-en");
+            const text = el.getAttribute(`data-lang-${lang}`) || el.getAttribute("data-lang-en");
             if (text === null) continue;
             if (el.children.length === 0) {
               el.textContent = text;
             } else {
-              // Only update text nodes, leave child elements untouched
               let updated = false;
               for (const node of el.childNodes) {
-                if (
-                  node.nodeType === Node.TEXT_NODE &&
-                  node.textContent.trim()
-                ) {
+                if (node.nodeType === Node.TEXT_NODE && node.textContent.trim()) {
                   node.textContent = " " + text + " ";
                   updated = true;
                   break;
@@ -2253,21 +565,14 @@ JAVASCRIPT
             }
           }
 
-          // Update active language button styling
           for (const btn of langButtons) {
-            btn.classList.toggle(
-              "active",
-              btn.getAttribute("data-lang") === lang,
-            );
+            btn.classList.toggle("active", btn.getAttribute("data-lang") === lang);
           }
 
-          // Re-render food cards with new language
           renderFoodCards();
-
           localStorage.setItem("royalFeastLang", lang);
         }
 
-        // Language button click handlers (single delegated listener)
         document.addEventListener("click", (e) => {
           const btn = e.target.closest(".lang-btn");
           if (!btn) return;
@@ -2275,35 +580,23 @@ JAVASCRIPT
           if (lang) switchLanguage(lang);
         });
 
-        // ============================================
-        // DARK / LIGHT MODE TOGGLE (instant, no flash)
-        // ============================================
+        // DARK MODE
         function toggleDarkMode() {
           document.body.classList.toggle("dark-mode");
           const isDark = document.body.classList.contains("dark-mode");
-          darkToggle.querySelector("i").className = isDark
-            ? "fas fa-sun"
-            : "fas fa-moon";
+          darkToggle.querySelector("i").className = isDark ? "fas fa-sun" : "fas fa-moon";
           localStorage.setItem("royalFeastDarkMode", isDark ? "dark" : "light");
         }
-
         darkToggle.addEventListener("click", toggleDarkMode);
-
-        // Sync toggle icon with current state (dark mode already applied by inline script)
         if (document.body.classList.contains("dark-mode")) {
           darkToggle.querySelector("i").className = "fas fa-sun";
         }
 
-        // ============================================
-        // RENDER FOOD CARDS (uses DocumentFragment for batch DOM insert)
-        // ============================================
+        // RENDER FOOD CARDS
         const categoryNames = {
           "grilled-meats": { en: "Grilled Meat", ar: "مشويات", ku: "بژارتی" },
-          "fast-food": {
-            en: "Fast Food",
-            ar: "وجبة سريعة",
-            ku: "خوارنێت بلەز",
-          },
+          "fast-food": { en: "Fast Food", ar: "وجبة سريعة", ku: "خوارنێت بلەز" },
+          drinks: { en: "Drinks", ar: "مشروبات", ku: "خواردنەوە" },
         };
 
         function getLangKey(lang) {
@@ -2315,24 +608,17 @@ JAVASCRIPT
 
           let filteredItems = foodItems;
           if (activeFilter !== "all") {
-            filteredItems = filteredItems.filter(
-              (item) => item.category === activeFilter,
-            );
+            filteredItems = filteredItems.filter((item) => item.category === activeFilter);
           }
           if (searchQuery.trim()) {
             const query = searchQuery.trim().toLowerCase();
             filteredItems = filteredItems.filter((item) => {
-              const name = (
-                item[`name${langKey}`] || item.nameEn
-              ).toLowerCase();
-              const desc = (
-                item[`desc${langKey}`] || item.descEn
-              ).toLowerCase();
+              const name = (item[`name${langKey}`] || item.nameEn || "").toLowerCase();
+              const desc = (item[`desc${langKey}`] || item.descEn || "").toLowerCase();
               return name.includes(query) || desc.includes(query);
             });
           }
 
-          // Clear grid efficiently
           foodGrid.textContent = "";
 
           if (filteredItems.length === 0) {
@@ -2349,77 +635,61 @@ JAVASCRIPT
             return;
           }
 
-          // Build all cards into a fragment (one DOM insertion = no reflow per card)
           const fragment = document.createDocumentFragment();
           const cards = [];
 
           filteredItems.forEach((item, index) => {
             const itemName = item[`name${langKey}`] || item.nameEn;
-            const itemDesc = item[`desc${langKey}`] || item.descEn;
             const catName = categoryNames[item.category]
-              ? categoryNames[item.category][currentLanguage] ||
-                categoryNames[item.category]["en"]
+              ? categoryNames[item.category][currentLanguage] || categoryNames[item.category]["en"]
               : item.category;
+
+            const imgHtml = item.image
+              ? `<img src="${item.image}" alt="${itemName}" loading="lazy" decoding="async" width="400" height="300" referrerpolicy="no-referrer" onerror="this.outerHTML='<div class=&quot;img-fallback&quot;><i class=&quot;fas fa-utensils&quot;></i></div>'">`
+              : `<div class="img-fallback"><i class="fas fa-utensils"></i></div>`;
 
             const card = document.createElement("div");
             card.className = "food-card";
             card.style.transitionDelay = `${index * 0.04}s`;
             card.innerHTML = `
-                    <div class="food-card-img">
-                        <img src="${item.image}" alt="${itemName}" loading="lazy" decoding="async" width="400" height="300">
-                        <span class="category-badge ${item.badgeClass}">${catName}</span>
-                    </div>
-                    <div class="food-card-body">
-                        <h3>${itemName}</h3>
-                        <div class="food-card-footer">
-                            <span class="food-price">${item.price}</span>
-                            
-                        </div>
-                    </div>`;
+              <div class="food-card-img">
+                ${imgHtml}
+                <span class="category-badge ${item.badgeClass}">${catName}</span>
+              </div>
+              <div class="food-card-body">
+                <h3>${itemName}</h3>
+                <div class="food-card-footer">
+                  <span class="food-price">${item.price}</span>
+                </div>
+              </div>`;
             fragment.appendChild(card);
             cards.push(card);
           });
 
-          // Single DOM insertion
           foodGrid.appendChild(fragment);
 
-          // Trigger animations after paint using rAF
           requestAnimationFrame(() => {
-            for (const card of cards) {
-              card.classList.add("visible");
-            }
+            for (const card of cards) card.classList.add("visible");
           });
         }
 
-        // ============================================
-        // FILTER FUNCTIONALITY
-        // ============================================
+        // FILTERS
         filterButtonsContainer.addEventListener("click", (e) => {
           const btn = e.target.closest(".filter-btn");
           if (!btn) return;
-
-          // Update active button
-          document
-            .querySelectorAll(".filter-btn")
-            .forEach((b) => b.classList.remove("active"));
+          document.querySelectorAll(".filter-btn").forEach((b) => b.classList.remove("active"));
           btn.classList.add("active");
-
-          // Update filter and re-render
           activeFilter = btn.getAttribute("data-filter") || "all";
           renderFoodCards();
         });
 
-        // ============================================
-        // MOBILE MENU TOGGLE
-        // ============================================
+        // MOBILE MENU
         hamburger.addEventListener("click", () => {
           const isOpen = navLinks.classList.toggle("open");
           hamburger.setAttribute("aria-expanded", isOpen);
-          const icon = hamburger.querySelector("i");
-          icon.className = isOpen ? "fas fa-times" : "fas fa-bars";
+          hamburger.querySelector("i").className = isOpen ? "fas fa-times" : "fas fa-bars";
         });
 
-        // Close mobile menu when clicking a link
         navLinks.querySelectorAll("a").forEach((link) => {
           link.addEventListener("click", () => {
             navLinks.classList.remove("open");
@@ -2428,22 +698,15 @@ JAVASCRIPT
           });
         });
 
-        // Close mobile menu when clicking outside
         document.addEventListener("click", (e) => {
-          if (
-            !navLinks.contains(e.target) &&
-            !hamburger.contains(e.target) &&
-            navLinks.classList.contains("open")
-          ) {
+          if (!navLinks.contains(e.target) && !hamburger.contains(e.target) && navLinks.classList.contains("open")) {
             navLinks.classList.remove("open");
             hamburger.setAttribute("aria-expanded", "false");
             hamburger.querySelector("i").className = "fas fa-bars";
           }
         });
 
-        // ============================================
-        // STICKY NAVBAR SCROLL EFFECT (throttled + passive)
-        // ============================================
+        // NAVBAR SCROLL
         let scrollTicking = false;
         const sections = ["home", "menu", "location"];
 
@@ -2452,29 +715,20 @@ JAVASCRIPT
           scrollTicking = true;
           requestAnimationFrame(() => {
             navbar.classList.toggle("scrolled", window.scrollY > 50);
-
             let currentSection = "home";
             for (const id of sections) {
               const section = document.getElementById(id);
-              if (section && section.getBoundingClientRect().top <= 120) {
-                currentSection = id;
-              }
+              if (section && section.getBoundingClientRect().top <= 120) currentSection = id;
             }
             for (const link of navLinks.querySelectorAll("a")) {
-              link.classList.toggle(
-                "active",
-                link.getAttribute("href") === `#${currentSection}`,
-              );
+              link.classList.toggle("active", link.getAttribute("href") === `#${currentSection}`);
             }
             scrollTicking = false;
           });
         }
-
         window.addEventListener("scroll", onScroll, { passive: true });
 
-        // ============================================
-        // SCROLL ANIMATIONS (Intersection Observer)
-        // ============================================
+        // SCROLL ANIMATIONS
         const observer = new IntersectionObserver(
           (entries) => {
             for (const entry of entries) {
@@ -2486,14 +740,9 @@ JAVASCRIPT
           },
           { threshold: 0.1, rootMargin: "0px 0px -30px 0px" },
         );
+        for (const el of document.querySelectorAll(".animate-on-scroll")) observer.observe(el);
 
-        for (const el of document.querySelectorAll(".animate-on-scroll")) {
-          observer.observe(el);
-        }
-
-        // ============================================
-        // LAZY LOAD GOOGLE MAP (only when in view)
-        // ============================================
+        // LAZY MAP
         const mapContainer = document.querySelector(".map-container");
         if (mapContainer) {
           const mapObserver = new IntersectionObserver(
@@ -2512,11 +761,8 @@ JAVASCRIPT
           mapObserver.observe(mapContainer);
         }
 
-        // ============================================
-        // INITIALIZATION
-        // ============================================
+        // INIT
         function init() {
-          // Load saved language preference
           const savedLang = localStorage.getItem("royalFeastLang");
           if (savedLang && ["en", "ar", "ku"].includes(savedLang)) {
             currentLanguage = savedLang;
@@ -2526,21 +772,10 @@ JAVASCRIPT
             htmlElement.setAttribute("lang", "en");
             renderFoodCards();
           }
-
-          // Set initial active filter button
-          const allBtn = filterButtonsContainer.querySelector(
-            '[data-filter="all"]',
-          );
+          const allBtn = filterButtonsContainer.querySelector('[data-filter="all"]');
           if (allBtn) allBtn.classList.add("active");
         }
-
         init();
-
-        console.log("🍽️ Hacibaba Restaurant Website Ready");
-        console.log("   - 3 Languages: English, Arabic, Kurdish");
-        console.log("   - Dark/Light mode available");
-        console.log("   - " + foodItems.length + " menu items loaded");
-        console.log("   - Fully responsive & SEO-friendly");
       })();
     </script>
   </body>
