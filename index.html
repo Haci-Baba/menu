@@ -479,9 +479,8 @@
       (function () {
         // ============================================
         // FOOD DATA
-        // For the 5 new items (ids 19-23): paste your Google image link
-        // into the image: "" field (right-click image > Copy image address).
-        // If a link is empty or broken, a fork-and-knife icon shows instead.
+        // Items 19-23: put your own photo in the image: "" field, like img/pepsi.jpg
+        // If it is empty or broken, an icon shows instead.
         // ============================================
         const foodItems = [
           { id: 1, category: "grilled-meats", badgeClass: "مشويات", image: "img/9000 كباب.jpg", price: "8,000", nameEn: "Kebab", nameAr: "كباب", nameKu: "كباب" },
@@ -504,11 +503,11 @@
           { id: 18, category: "fast-food", badgeClass: "badge-fast", image: "img/میدیا ئیك لیب 500.jpg", price: "500", nameEn: "mussels", nameAr: "بلح البحر", nameKu: "میدیا" },
 
           // -------------------- NEW ITEMS --------------------
-          { id: 19, category: "grilled-meats", badgeClass: "مشويات", image: "", price: "2,000", nameEn: "Milak Wrap", nameAr: "لفة معلاق", nameKu: "لەفە میلاک" },
-          { id: 20, category: "grilled-meats", badgeClass: "مشويات", image: "", price: "1,500", nameEn: "Chicken Tikka Wrap", nameAr: "لفة تكة دجاج", nameKu: "لەفە تكە مریشک" },
-          { id: 21, category: "fast-food", badgeClass: "badge-fast", image: "", price: "6,000", nameEn: "Biase Box", nameAr: "بوكس بياسي", nameKu: "بوکسا بیاسێ" },
-          { id: 22, category: "drinks", badgeClass: "badge-drink", image: "", price: "500", nameEn: "Pepsi", nameAr: "بيبسي", nameKu: "بێبسی" },
-          { id: 23, category: "drinks", badgeClass: "badge-drink", image: "", price: "250", nameEn: "Water", nameAr: "ماء", nameKu: "ئاڤ" },
+          { id: 19, category: "grilled-meats", badgeClass: "مشويات", image: "img/Milak Wrap.jpg", price: "2,000", nameEn: "Milak Wrap", nameAr: "لفة معلاق", nameKu: "لەفە میلاک" },
+          { id: 20, category: "grilled-meats", badgeClass: "مشويات", image: "img/Chicken-Tikka.jpg", price: "1,500", nameEn: "Chicken Tikka Wrap", nameAr: "لفة تكة دجاج", nameKu: "لەفە تكە مریشک" },
+          { id: 21, category: "fast-food", badgeClass: "badge-fast", image: "img/boxbiase.jpeg", price: "6,000", nameEn: "Biase Box", nameAr: "بوكس بياسي", nameKu: "بوکسا بیاسێ" },
+          { id: 22, category: "drinks", badgeClass: "badge-drink", image: "img/pepsi.jpg", price: "500", nameEn: "Pepsi", nameAr: "بيبسي", nameKu: "بێبسی" },
+          { id: 23, category: "drinks", badgeClass: "badge-drink", image: "img/water.png", price: "250", nameEn: "Water", nameAr: "ماء", nameKu: "ئاڤ" },
         ];
 
         const foodGrid = document.getElementById("foodGrid");
